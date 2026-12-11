@@ -1,6 +1,6 @@
 # Local media · 18.02SC Multivariable Calculus
 
-**Only this README is tracked in Git. Everything else in this directory (the original zip, `transcripts/`, any videos) is git-ignored and exists only on machines where it was placed.** Course page: <https://ocw.mit.edu/courses/18-02sc-multivariable-calculus-fall-2010/>. Licence of the material: CC BY-NC-SA 4.0 © MIT (see the [course README](../README.md)).
+**Only this README is tracked in Git. Everything else in this directory (the original zip, `transcripts/`, any videos) is git-ignored and exists only on machines where it was placed.** Course page: <https://ocw.mit.edu/courses/18-02sc-multivariable-calculus-fall-2010/>. Licence of the material: CC BY-NC-SA 4.0 © MIT (see the [course README](../../12-courses-and-learning-resources/mit-18-02sc-multivariable-calculus/README.md)).
 
 ## Contents
 

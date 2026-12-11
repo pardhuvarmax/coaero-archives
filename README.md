@@ -52,6 +52,7 @@ Cross-language implementations of the *same* problem are a deliberate goal. They
 | [12-courses-and-learning-resources](12-courses-and-learning-resources/README.md) | Eight learning paths and trusted resources | README, six stored MIT OCW courses |
 | [13-datasets-and-reference](13-datasets-and-reference/README.md) | Datasets, constants, standard test cases, provenance and checksums | README, no datasets yet |
 | [14-visualization-and-analysis](14-visualization-and-analysis/README.md) | Post-processing and scientific visualization | README |
+| [15-local](15-local/README.md) | Lecture-video indexes for stored courses; media git-ignored | README, eight course indexes |
 
 ## Layout
 
@@ -62,6 +63,7 @@ coaero-archives/
 ├── CITATION.cff           citation metadata
 ├── .gitignore  .editorconfig
 ├── 00-overview/ … 14-visualization-and-analysis/     one README.md each
+├── 15-local/              video indexes for stored courses (media git-ignored)
 ```
 
 Rules that keep the structure stable:
@@ -201,7 +203,7 @@ Known limitations of the current state:
 Run from the repository root:
 
 ```
-# every tracked directory has exactly one README.md (a course's local-media/ holds one tracked README.md and git-ignored files)
+# every tracked directory has exactly one README.md (15-local/<course>/ holds one tracked README.md and git-ignored files)
 for d in $(git ls-files | xargs -n1 dirname | sort -u); do
   [ "$(ls "$d" | grep -c '^README.md$')" = 1 ] || echo "README problem: $d"
 done

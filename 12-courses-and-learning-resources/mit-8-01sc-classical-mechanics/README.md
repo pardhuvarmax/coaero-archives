@@ -41,7 +41,7 @@ This first course in the physics curriculum introduces classical mechanics. Hist
 - Zip size 201,976,988 bytes, SHA-256 `06a219a6af4cd788e92d440d7a12e9dabc52cebca731d2c90a3316c33805e2d3`.
 - Only documents were kept (PDFs: lecture notes, problem sets, exams, solutions, readings). Everything else in the download was left out: lecture-video transcripts and captions, the OCW web pages and scripts, images and Java applets.
 
-- The original OCW download is kept locally in this course's [`local-media/`](local-media/README.md) directory, together with the video transcripts. Only that directory's README (an index of the lecture videos with YouTube links) is tracked. The zip and transcripts are git-ignored and exist only on machines where they were placed.
+- The original OCW download is kept locally in this course's [`15-local/mit-8-01sc-classical-mechanics/`](../../15-local/mit-8-01sc-classical-mechanics/README.md) directory, together with the video transcripts. Only that directory's README (an index of the lecture videos with YouTube links) is tracked. The zip and transcripts are git-ignored and exist only on machines where they were placed.
 
 What was left out of the PDFs:
 - 203 × video transcripts (incl. translated)

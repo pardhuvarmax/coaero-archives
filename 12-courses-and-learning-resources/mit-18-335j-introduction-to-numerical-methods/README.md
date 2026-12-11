@@ -40,7 +40,7 @@ This course offers an advanced introduction to numerical analysis, with a focus 
 
 - Source: OCW offline course download <https://ocw.mit.edu/courses/18-335j-introduction-to-numerical-methods-spring-2019/18.335j-spring-2019.zip>, retrieved 2026-12-11.
 - Zip size 24,953,456 bytes, SHA-256 `2b092383796806ac58d0f4a05afd65b865a2f18e3ea20e2b8bd4d0d1eedc855f`.
-- The original OCW download is kept locally in this course's `local-media/` directory. It is git-ignored and never committed, so it exists only on machines where it was placed there. This course has no lecture videos in the download.
+- The original OCW download is kept locally in this course's `15-local/mit-18-335j-introduction-to-numerical-methods/` directory. It is git-ignored and never committed, so it exists only on machines where it was placed there. This course has no lecture videos in the download.
 - Only documents were kept (PDFs: lecture notes, problem sets, exams, solutions, readings). Everything else in the download was left out: lecture-video transcripts and captions, the OCW web pages and scripts, images and Java applets.
 
 What was left out of the PDFs:

@@ -1,6 +1,6 @@
 # Local media · 18.085 Computational Science and Engineering I
 
-**Only this README is tracked in Git. Everything else in this directory (the original zip, `transcripts/`, any videos) is git-ignored and exists only on machines where it was placed.** Course page: <https://ocw.mit.edu/courses/18-085-computational-science-and-engineering-i-fall-2008/>. Licence of the material: CC BY-NC-SA 4.0 © MIT (see the [course README](../README.md)).
+**Only this README is tracked in Git. Everything else in this directory (the original zip, `transcripts/`, any videos) is git-ignored and exists only on machines where it was placed.** Course page: <https://ocw.mit.edu/courses/18-085-computational-science-and-engineering-i-fall-2008/>. Licence of the material: CC BY-NC-SA 4.0 © MIT (see the [course README](../../12-courses-and-learning-resources/mit-18-085-computational-science-and-engineering-i/README.md)).
 
 ## Contents
 

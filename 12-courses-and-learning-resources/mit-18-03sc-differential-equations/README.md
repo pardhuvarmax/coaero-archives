@@ -44,7 +44,7 @@ The laws of nature are expressed as differential equations. Scientists and engin
 - Zip size 106,312,140 bytes, SHA-256 `781a514bdca575ee4c0f1b91d5771adc9f981768592e9a387987c91316be9bb7`.
 - Only documents were kept (PDFs: lecture notes, problem sets, exams, solutions, readings). Everything else in the download was left out: lecture-video transcripts and captions, the OCW web pages and scripts, images and Java applets.
 
-- The original OCW download is kept locally in this course's [`local-media/`](local-media/README.md) directory, together with the video transcripts. Only that directory's README (an index of the lecture videos with YouTube links) is tracked. The zip and transcripts are git-ignored and exist only on machines where they were placed.
+- The original OCW download is kept locally in this course's [`15-local/mit-18-03sc-differential-equations/`](../../15-local/mit-18-03sc-differential-equations/README.md) directory, together with the video transcripts. Only that directory's README (an index of the lecture videos with YouTube links) is tracked. The zip and transcripts are git-ignored and exist only on machines where they were placed.
 
 What was left out of the PDFs:
 - 121 × video transcripts (incl. translated)

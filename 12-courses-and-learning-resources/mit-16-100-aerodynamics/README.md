@@ -41,7 +41,7 @@ This course extends fluid mechanic concepts from Unified Engineering to the aero
 
 - Source: OCW offline course download <https://ocw.mit.edu/courses/16-100-aerodynamics-fall-2005/16.100-fall-2005.zip>, retrieved 2026-12-11.
 - Zip size 20,085,590 bytes, SHA-256 `6c49ad86f08ec0b7fd95a20c0ca3abb5004299fde369bf53d6949880d5eff41d`.
-- The original OCW download is kept locally in this course's `local-media/` directory. It is git-ignored and never committed, so it exists only on machines where it was placed there. This course has no lecture videos in the download.
+- The original OCW download is kept locally in this course's `15-local/mit-16-100-aerodynamics/` directory. It is git-ignored and never committed, so it exists only on machines where it was placed there. This course has no lecture videos in the download.
 - Only documents were kept (PDFs: lecture notes, problem sets, exams, solutions, readings). Everything else in the download was left out: lecture-video transcripts and captions, the OCW web pages and scripts, images and Java applets.
 
 What was left out of the PDFs:

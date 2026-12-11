@@ -39,7 +39,7 @@ The major focus of 16.13 is on boundary layers, and boundary layer theory subjec
 
 - Source: OCW offline course download <https://ocw.mit.edu/courses/16-13-aerodynamics-of-viscous-fluids-fall-2003/16.13-fall-2003.zip>, retrieved 2026-12-11.
 - Zip size 17,789,631 bytes, SHA-256 `9101279f217df91fa98d3cb0f38310edfc8174f418542c5baece361afe03cfb0`.
-- The original OCW download is kept locally in this course's `local-media/` directory. It is git-ignored and never committed, so it exists only on machines where it was placed there. This course has no lecture videos in the download.
+- The original OCW download is kept locally in this course's `15-local/mit-16-13-aerodynamics-of-viscous-fluids/` directory. It is git-ignored and never committed, so it exists only on machines where it was placed there. This course has no lecture videos in the download.
 - Only documents were kept (PDFs: lecture notes, problem sets, exams, solutions, readings). Everything else in the download was left out: lecture-video transcripts and captions, the OCW web pages and scripts, images and Java applets.
 
 What was left out of the PDFs:

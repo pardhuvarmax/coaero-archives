@@ -1,6 +1,6 @@
 # Local media · 8.03SC Physics III: Vibrations and Waves
 
-**Only this README is tracked in Git. Everything else in this directory (the original zip, `transcripts/`, any videos) is git-ignored and exists only on machines where it was placed.** Course page: <https://ocw.mit.edu/courses/8-03sc-physics-iii-vibrations-and-waves-fall-2016/>. Licence of the material: CC BY-NC-SA 4.0 © MIT (see the [course README](../README.md)).
+**Only this README is tracked in Git. Everything else in this directory (the original zip, `transcripts/`, any videos) is git-ignored and exists only on machines where it was placed.** Course page: <https://ocw.mit.edu/courses/8-03sc-physics-iii-vibrations-and-waves-fall-2016/>. Licence of the material: CC BY-NC-SA 4.0 © MIT (see the [course README](../../12-courses-and-learning-resources/mit-8-03sc-vibrations-and-waves/README.md)).
 
 ## Contents
 

@@ -113,10 +113,10 @@ runs/
 *.7z
 
 # --- Local-only media (original course downloads, videos, transcripts, images) ---
-# Everything inside local-media/ is ignored except its README.md index.
+# Everything inside 15-local/<course>/ is ignored except its README.md index.
 # Keep these rules after the archive exceptions above so they take precedence.
-**/local-media/*
-!**/local-media/README.md
+15-local/*/*
+!15-local/*/README.md
 
 # --- Secrets ---
 .env

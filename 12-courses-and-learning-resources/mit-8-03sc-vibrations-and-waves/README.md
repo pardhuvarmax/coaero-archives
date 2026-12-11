@@ -42,7 +42,7 @@ Vibrations and waves are everywhere. If you take any system and disturb it from 
 
 - Source: OCW offline course download <https://ocw.mit.edu/courses/8-03sc-physics-iii-vibrations-and-waves-fall-2016/8.03sc-fall-2016.zip>, retrieved 2026-12-11.
 - Zip size 136,953,133 bytes, SHA-256 `b81745a94f6d387aa9ecb8b501a716a0612dd8c543db2ebd67eff12bac6b9516`.
-- The original OCW download is kept locally in this course's [`local-media/`](local-media/README.md) directory, together with the video transcripts. Only that directory's README (an index of the lecture videos with YouTube links) is tracked. The zip and transcripts are git-ignored and exist only on machines where they were placed.
+- The original OCW download is kept locally in this course's [`15-local/mit-8-03sc-vibrations-and-waves/`](../../15-local/mit-8-03sc-vibrations-and-waves/README.md) directory, together with the video transcripts. Only that directory's README (an index of the lecture videos with YouTube links) is tracked. The zip and transcripts are git-ignored and exist only on machines where they were placed.
 - Only documents were kept (PDFs: lecture notes, problem sets, exams, solutions, readings). Everything else in the download was left out: lecture-video transcripts and captions, the OCW web pages and scripts, images and Java applets.
 
 What was left out of the PDFs:

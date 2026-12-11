@@ -40,7 +40,7 @@ This course provides a review of linear algebra, including applications to netwo
 
 - Source: OCW offline course download <https://ocw.mit.edu/courses/18-085-computational-science-and-engineering-i-fall-2008/18.085-fall-2008.zip>, retrieved 2026-12-11.
 - Zip size 30,585,904 bytes, SHA-256 `bbeee446f57d3216de4e9f827882dce755a54ed28f7c36f3940e8fde246d7fff`.
-- The original OCW download is kept locally in this course's [`local-media/`](local-media/README.md) directory, together with the video transcripts. Only that directory's README (an index of the lecture videos with YouTube links) is tracked. The zip and transcripts are git-ignored and exist only on machines where they were placed.
+- The original OCW download is kept locally in this course's [`15-local/mit-18-085-computational-science-and-engineering-i/`](../../15-local/mit-18-085-computational-science-and-engineering-i/README.md) directory, together with the video transcripts. Only that directory's README (an index of the lecture videos with YouTube links) is tracked. The zip and transcripts are git-ignored and exist only on machines where they were placed.
 - Only documents were kept (PDFs: lecture notes, problem sets, exams, solutions, readings). Everything else in the download was left out: lecture-video transcripts and captions, the OCW web pages and scripts, images and Java applets.
 
 What was left out of the PDFs:

@@ -1,6 +1,6 @@
 # Local media · 8.01SC Classical Mechanics
 
-**Only this README is tracked in Git. Everything else in this directory (the original zip, `transcripts/`, any videos) is git-ignored and exists only on machines where it was placed.** Course page: <https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/>. Licence of the material: CC BY-NC-SA 4.0 © MIT (see the [course README](../README.md)).
+**Only this README is tracked in Git. Everything else in this directory (the original zip, `transcripts/`, any videos) is git-ignored and exists only on machines where it was placed.** Course page: <https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/>. Licence of the material: CC BY-NC-SA 4.0 © MIT (see the [course README](../../12-courses-and-learning-resources/mit-8-01sc-classical-mechanics/README.md)).
 
 ## Contents
 

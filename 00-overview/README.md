@@ -49,6 +49,21 @@ Typical flow: a topic is studied (01–05), implemented (08), probed with a focu
 - Visualization data: `.vtk/.vtu/.vtp/.xdmf`. Meshes: `.msh/.su2/.cgns`. Figures: `.png/.svg/.pdf`.
 - Large generated data, binaries, build directories and caches are not committed. Use external storage or Git LFS where versioning is needed.
 
+## Where your own work goes
+
+Domain directories (01–07) document scope; your own work lives in subdirectories created when there is something to put in them, each with one `README.md`.
+
+| Your work | Location | Example |
+| --- | --- | --- |
+| Derivations and study write-ups | A subdirectory of the matching domain (`01`–`07`), as `.tex`/`.pdf`/`.ipynb` | `03-computational-sciences/finite-volume-derivations/` |
+| A focused study, or your solutions to coursework | `09-experiments/<name>/` | `09-experiments/ps3-node-ordering/` |
+| Reusable solvers and software | `08-projects/<name>/` | `08-projects/incompressible-cfd-solver/` |
+| Measured performance | `10-benchmarks-and-performance/<name>/` | `10-benchmarks-and-performance/julia-cpp-python-heat-solver/` |
+| Notes on a paper, reproductions, research questions | `11-research-and-literature/<topic>/` | `11-research-and-literature/lid-driven-cavity-reproduction/` |
+| Figures and post-processing tools | Next to the result they come from, or `14-visualization-and-analysis/<name>/` | |
+
+Other people's material is kept apart: courses and papers go in `12` and `11`, data in `13`, each with its licence recorded (see [third-party material](../README.md#third-party-material-and-licences)). Keep your own solutions and notes out of third-party directories.
+
 ## Reproducibility standard
 
 Any result committed to the repository should record:

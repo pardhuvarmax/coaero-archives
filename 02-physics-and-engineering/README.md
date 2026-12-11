@@ -47,6 +47,9 @@ Each physical model should be traced to its mathematical form ([01](../01-mathem
 - S. R. Turns, *An Introduction to Combustion*
 - L. E. Malvern, *Introduction to the Mechanics of a Continuous Medium*
 
-## Content policy
+## Policy
 
-Emphasis is on physical understanding rather than catalogue completeness. For every model, record the governing law, assumptions, constitutive relations and the regime where it applies.
+- Emphasis is on physical understanding rather than catalogue completeness. For every model record the governing law, assumptions, constitutive relations and the regime where it applies.
+- Property values, constants and standard atmospheres are kept with their sources in [13](../13-datasets-and-reference/README.md), not retyped here from memory.
+- Cite the source of every equation, correlation and empirical coefficient. Do not copy textbook text or figures.
+- Use only publicly available data. Do not add proprietary or access-restricted engineering data.

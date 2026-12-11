@@ -57,3 +57,12 @@ One subdirectory per benchmark study, each with a `README.md` (setup, procedure,
 
 - G. Hager and G. Wellein, *Introduction to High Performance Computing for Scientists and Engineers*
 - T. Hoefler and R. Belli, "Scientific Benchmarking of Parallel Computing Systems", SC15
+
+## Policy
+
+- **No number without raw data.** Every reported figure traces to committed raw measurements (`.csv`/`.json`) and the exact command that produced them.
+- Document hardware, OS, compiler, library and runtime versions, input size, repetitions, warm-up and correctness check for every benchmark.
+- Compare implementations only after confirming they give equivalent results within a stated tolerance, and state how much tuning effort each received.
+- Run on an otherwise idle machine and record power or frequency settings where they matter.
+- Results are valid only for the documented environment. Date them and re-run after changes to hardware, compiler or code.
+- Never fill a table with estimated or remembered numbers. Leave it empty until measured.

@@ -48,3 +48,10 @@ For each method, document the algorithm in pseudocode or equations, its stabilit
 - P. J. Roache, *Verification and Validation in Computational Science and Engineering*
 - W. L. Oberkampf and C. J. Roy, *Verification and Validation in Scientific Computing*
 - T. J. R. Hughes, *The Finite Element Method*
+
+## Policy
+
+- A method write-up states the algorithm, its stability limit, its cost and its order of accuracy, with a source.
+- No statement that a method or code "works" without numbers: observed order of accuracy, error norms and the configuration that produced them.
+- Substantial implementations live in [08](../08-projects/README.md) and focused studies in [09](../09-experiments/README.md). This README holds the method documentation and links.
+- Verification (correct solution of the equations) and validation (correct equations) are labelled separately everywhere.

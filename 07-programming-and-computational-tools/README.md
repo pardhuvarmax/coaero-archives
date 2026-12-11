@@ -87,3 +87,11 @@ Linux and shell scripting; Git/GitHub; GCC and Clang; CMake; Julia package envir
 - PETSc: <https://petsc.org> · Kokkos: <https://kokkos.org> · Eigen: <https://eigen.tuxfamily.org>
 - ParaView: <https://www.paraview.org> · Gmsh: <https://gmsh.info> · FEniCS: <https://fenicsproject.org>
 - HDF5: <https://www.hdfgroup.org> · VTK: <https://vtk.org>
+
+## Policy
+
+- This README documents tools. Implementations live in [08](../08-projects/README.md) and [09](../09-experiments/README.md).
+- Pin and record versions of languages, compilers and libraries with every result.
+- Do not vendor third-party library source or commit binaries and build directories. Reference dependencies through package managers, and record each dependency's licence when it is added to a project.
+- Installation notes belong in this README or the relevant project README, not in scattered scripts without documentation.
+- Prefer open-source tools and open formats so work stays reproducible.

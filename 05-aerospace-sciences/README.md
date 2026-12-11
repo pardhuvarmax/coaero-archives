@@ -59,3 +59,10 @@ Each application is approached from simple to complex, with verification at each
 - B. L. Stevens, F. L. Lewis and E. N. Johnson, *Aircraft Control and Simulation*
 - D. G. Hull, *Fundamentals of Airplane Flight Mechanics*
 - D. M. Goebel and I. Katz, *Fundamentals of Electric Propulsion*
+
+## Policy
+
+- Use only publicly available, openly licensed or self-generated data. Do not add proprietary, export-controlled or confidential vehicle or engine data.
+- State the modelling regime and fidelity of every model (analytical, quasi-1D, 2D, 3D, coupled) and its limits.
+- A simulation here is a study, not a design or safety qualification. Do not present results as flight- or mission-ready.
+- Airfoil, thermodynamic and atmospheric data are kept with provenance in [13](../13-datasets-and-reference/README.md). Cite each source of published performance numbers.

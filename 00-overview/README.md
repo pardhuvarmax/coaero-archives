@@ -88,3 +88,12 @@ Rules: never fabricate results, measurements, publications or validation claims;
 | 6 | Research: reproducing published methods, original investigations |
 
 The current stage is 1.
+
+## Policy
+
+- **Conventions live here.** Any change to repository conventions is made in this README first, then reflected elsewhere.
+- **The 15 top-level directories and their numbering are fixed.** Add a subdirectory only when real content needs it; never add a top-level directory without updating this README and the root README.
+- **One `README.md` per directory, no other Markdown documentation files.** Check with the maintenance commands in the [root README](../README.md#maintenance-checks).
+- **Third-party material is kept apart from original work**, in its own directory with its licence stated, and listed in the root README's third-party table.
+- **Never commit** secrets, credentials, personal data, compiled binaries, build output or large generated data.
+- **Commit messages** state what changed and why, and never claim results the repository does not contain.

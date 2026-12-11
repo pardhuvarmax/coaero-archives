@@ -43,3 +43,11 @@ Consumes output from [08](../08-projects/README.md) and [09](../09-experiments/R
 
 - ParaView documentation: <https://docs.paraview.org> · PyVista: <https://docs.pyvista.org> · Matplotlib: <https://matplotlib.org>
 - F. Crameri, G. E. Shephard and P. J. Heron, "The misuse of colour in science communication", *Nature Communications* 11, 5444 (2020)
+
+## Policy
+
+- Every figure traces to a result file and the script that produced it. Prefer scripted post-processing over manual GUI steps.
+- Commit small figures (`.svg`, `.pdf`, `.png`). Keep large fields, animations and raw output outside Git.
+- Do not reproduce figures from papers or books unless the licence allows it. Regenerate them from data with attribution.
+- Label every figure as simulation, measurement or schematic. Generated images are never presented as experimental evidence.
+- Axes carry units. State colour-map ranges, use perceptually uniform and colour-blind-safe maps, and disclose smoothing, clipping or filtering.

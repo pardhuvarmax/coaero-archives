@@ -46,6 +46,9 @@ Derivations are checked numerically wherever possible, such as symbolic differen
 - R. J. LeVeque, *Finite Difference Methods for Ordinary and Partial Differential Equations*
 - M. Spivak, *Calculus on Manifolds* (rigorous vector calculus; optional)
 
-## Content policy
+## Policy
 
-Mathematical derivations are stored here as README sections or as typeset/notebook files, not as separate Markdown notes. A derivation states its assumptions and notation.
+- Derivations are stored as typeset documents (`.tex`/`.pdf`) or notebooks (`.ipynb`) in a subdirectory with a README, not as separate Markdown notes. Each states its assumptions and notation.
+- Write in your own words and cite sources. Do not copy textbook passages, figures or worked solutions.
+- Check derivations numerically where possible (symbolic vs finite-difference, analytical vs computed eigenvalues) and say what was checked.
+- Exercises from a course or textbook belong with that resource ([12](../12-courses-and-learning-resources/README.md)) or as your own solutions in [09](../09-experiments/README.md), not here.

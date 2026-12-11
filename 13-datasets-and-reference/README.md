@@ -46,3 +46,12 @@ One subdirectory per dataset or reference collection, each with a `README.md` gi
 ## Connections
 
 Supplies validation data to [09](../09-experiments/README.md) and [08](../08-projects/README.md); physical background in [02](../02-physics-and-engineering/README.md). Visual analysis of data is in [14](../14-visualization-and-analysis/README.md); literature sources in [11](../11-research-and-literature/README.md).
+
+## Policy
+
+- Every dataset entry records source and URL or DOI, authors, licence, retrieval date, format and SHA-256 checksum.
+- Check the licence before redistributing. If redistribution is not allowed, commit the retrieval script and checksum, not the data.
+- Files over about 10 MB go to external storage or Git LFS, with a retrieval script. Keep small reference tables in Git.
+- Never label synthetic, generated or digitized data as measured data. State how digitized data was extracted and its uncertainty.
+- No personal or sensitive data.
+- Reference values (constants, properties) cite their source and uncertainty. Do not retype values from memory.

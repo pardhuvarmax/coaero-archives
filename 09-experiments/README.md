@@ -59,3 +59,12 @@ Each directory that exists has exactly one `README.md`.
 ## Connections
 
 Experiments test the methods of [03](../03-computational-sciences/README.md) and [04](../04-fluid-dynamics-and-cfd/README.md), may feed questions to [11](../11-research-and-literature/README.md), and use tools from [07](../07-programming-and-computational-tools/README.md).
+
+## Policy
+
+- One experiment answers one stated question. Create its directory when you run it, never as a placeholder.
+- State the exact commands, configuration, seeds and environment needed to reproduce the result.
+- Report the numerical error and convergence behaviour. Keep observations separate from conclusions.
+- Keep negative, inconclusive and failed runs. Do not select only the favourable cases.
+- Commit only small results (CSV, JSON, figures). Large raw output stays out of Git.
+- Solutions to external coursework or paper reproductions are labelled as such and cite the source ([11](../11-research-and-literature/README.md), [12](../12-courses-and-learning-resources/README.md)).

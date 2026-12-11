@@ -63,3 +63,11 @@ OpenFOAM, SU2, ParaView and Gmsh for established workflows; custom solvers in Ju
 - S. B. Pope, *Turbulent Flows*
 - J. D. Anderson, *Computational Fluid Dynamics: The Basics with Applications*
 - OpenFOAM: <https://www.openfoam.org> · SU2: <https://su2code.github.io>
+
+## Policy
+
+- A CFD result is reported with quantified error against an analytical solution, benchmark or experiment, plus convergence behaviour. A contour plot alone is not evidence.
+- Solvers go in [08](../08-projects/README.md), canonical cases in [09](../09-experiments/README.md), reference data in [13](../13-datasets-and-reference/README.md).
+- Record mesh, schemes, turbulence model, boundary conditions and software versions. Commit only small meshes. Document how to regenerate large ones.
+- Case files copied or adapted from OpenFOAM, SU2 or other tutorials keep their original licence, noted in their directory.
+- Experimental data must be cited to its source. Never present simulation output as measurement.

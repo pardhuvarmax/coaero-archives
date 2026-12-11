@@ -49,3 +49,10 @@ OpenMP, MPI (OpenMPI/MPICH), CUDA, Kokkos, PETSc, Trilinos, mpi4py, CUDA.jl, Ker
 - D. B. Kirk and W. W. Hwu, *Programming Massively Parallel Processors*
 - MPI Forum: <https://www.mpi-forum.org> · OpenMP: <https://www.openmp.org>
 - S. Williams, A. Waterman and D. Patterson, "Roofline: An Insightful Visual Performance Model for Multicore Architectures", *Communications of the ACM* 52(4), 2009
+
+## Policy
+
+- **Correctness before speed.** An optimized or parallel version is checked against a serial reference, with the tolerance stated, before any performance claim.
+- Performance numbers appear only in [10](../10-benchmarks-and-performance/README.md) with full environment documentation. This README explains concepts and does not quote unmeasured speedups.
+- Do not commit credentials, hostnames, usernames, allocation or account names, or other cluster-identifying details. Keep job scripts generic and document the environment they assume.
+- Do not commit profiler traces, core dumps or job output (see `.gitignore`).

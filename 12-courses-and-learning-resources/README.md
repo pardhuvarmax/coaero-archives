@@ -53,3 +53,11 @@ Third-party course files keep their own licence, which is stated in the course R
 ## Progress tracking
 
 Record progress as dated entries in this README (what was completed, what remains). Detailed study notes belong with the relevant topic README, not in separate files.
+
+## Policy
+
+- **Link by default.** Store course files only when their licence permits redistribution (for example MIT OpenCourseWare under CC BY-NC-SA 4.0).
+- Each stored course gets its own directory containing its licence text, copyright holder, source URL, retrieval date and a note of any changes, plus a row in the root README's third-party table. Keep it apart from original work.
+- Do not store paywalled course content, textbooks, solution manuals, or other people's graded solutions.
+- Add a resource to the lists only after using it or verifying it exists, and record when its link was last checked.
+- Your own notes and solutions belong in the relevant domain directory or [09](../09-experiments/README.md), not inside a third-party course directory.

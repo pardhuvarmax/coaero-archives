@@ -99,6 +99,9 @@ runs/
 *.npy
 *.npz
 
+# --- Local-only media (original course downloads, videos, transcripts, images) ---
+local-media/
+
 # --- Archives ---
 *.zip
 # Third-party course archives that are stored deliberately

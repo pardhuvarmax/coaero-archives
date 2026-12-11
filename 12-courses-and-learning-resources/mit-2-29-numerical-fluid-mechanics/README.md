@@ -13,7 +13,7 @@ Course materials from MIT OpenCourseWare, taught by Prof. Pierre Lermusiaux (Mec
 | Item | Detail |
 | --- | --- |
 | Licensor / copyright | Massachusetts Institute of Technology, 2015 (instructor: Prof. Pierre Lermusiaux) |
-| Licence | CC BY-NC-SA 4.0: [summary](https://creativecommons.org/licenses/by-nc-sa/4.0/), [legal code](https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode). Full text stored here: [LICENSE-CC-BY-NC-SA-4.0.txt](LICENSE-CC-BY-NC-SA-4.0.txt) (retrieved 2026-12-11 from creativecommons.org) |
+| Licence | CC BY-NC-SA 4.0: [summary](https://creativecommons.org/licenses/by-nc-sa/4.0/), [legal code](https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode). Full text stored here: [LICENSE-CC-BY-NC-SA-4.0.txt](../LICENSE-CC-BY-NC-SA-4.0.txt) (retrieved 2026-12-11 from creativecommons.org) |
 | Source of the licence statement | The OCW course site (a Creative Commons link in its footer) and the [MIT OCW terms](https://ocw.mit.edu/terms/) |
 | Changes made | Renamed files only (original names in the tables of each subdirectory). No content was edited |
 | Endorsement | MIT OpenCourseWare does not endorse this repository |
@@ -47,6 +47,8 @@ The course also had recitations, a final project and student project presentatio
 6. **Navier-Stokes solvers (L16–18):** pressure correction, fractional step, vorticity and artificial-compressibility methods.
 7. **Geometry and other methods (L19–22):** grid generation, finite volumes on complex geometries, finite elements (continuous and discontinuous Galerkin), spectral methods, boundary-element and panel methods.
 8. **Turbulence (L23–25):** turbulence models and numerical simulation.
+
+- The original OCW download is kept locally in this course's `local-media/` directory. It is git-ignored and never committed, so it exists only on machines where it was placed there.
 
 ## How it maps to this archive
 

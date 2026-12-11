@@ -43,8 +43,13 @@ For each resource record: title, author or institution, URL or ISBN, level, whic
 | Course | Level | Paths | Licence |
 | --- | --- | --- | --- |
 | [MIT 2.29 Numerical Fluid Mechanics, Spring 2015](mit-2-29-numerical-fluid-mechanics/README.md) (Lermusiaux; 25 lectures, 6 problem sets, 2 quizzes, MATLAB scripts) | Graduate | 3 (numerical methods), 5 (CFD) | CC BY-NC-SA 4.0, **not** MIT |
+| [MIT 18.01SC Single Variable Calculus, Fall 2010](mit-18-01sc-single-variable-calculus/README.md) (Jerison) | Undergraduate | 1 (mathematics) | CC BY-NC-SA 4.0, **not** MIT |
+| [MIT 18.02SC Multivariable Calculus, Fall 2010](mit-18-02sc-multivariable-calculus/README.md) (Auroux) | Undergraduate | 1 (mathematics) | CC BY-NC-SA 4.0, **not** MIT |
+| [MIT 18.03SC Differential Equations, Fall 2011](mit-18-03sc-differential-equations/README.md) (Mattuck, Miller, Orloff, Lewis) | Undergraduate | 1 (mathematics) | CC BY-NC-SA 4.0, **not** MIT |
+| [MIT 18.06SC Linear Algebra, Fall 2011](mit-18-06sc-linear-algebra/README.md) (Strang) | Undergraduate | 1 (mathematics) | CC BY-NC-SA 4.0, **not** MIT |
+| [MIT 8.01SC Classical Mechanics, Fall 2016](mit-8-01sc-classical-mechanics/README.md) (Chakrabarty, Dourmashkin et al.) | Undergraduate | 4 (physics foundations) | CC BY-NC-SA 4.0, **not** MIT |
 
-Third-party course files keep their own licence, which is stated in the course README.
+Third-party course files keep their own licence, which is stated in each course README. The shared licence text is [LICENSE-CC-BY-NC-SA-4.0.txt](LICENSE-CC-BY-NC-SA-4.0.txt). The MIT OCW courses here contain course PDFs only. Videos and transcripts were not stored.
 
 ## Documentation hubs
 

@@ -22,4 +22,4 @@ The scripts were not run or checked when added. Julia, C++ or Python ports shoul
 
 ## Licence
 
-**License: CC BY-NC-SA 4.0, not the repository's MIT license.** © Massachusetts Institute of Technology. [Licence summary](https://creativecommons.org/licenses/by-nc-sa/4.0/) · [full legal code](https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode) · [stored copy](../LICENSE-CC-BY-NC-SA-4.0.txt) · [MIT OCW terms](https://ocw.mit.edu/terms/). See the [course README](../README.md) for conditions.
+**License: CC BY-NC-SA 4.0, not the repository's MIT license.** © Massachusetts Institute of Technology. [Licence summary](https://creativecommons.org/licenses/by-nc-sa/4.0/) · [full legal code](https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode) · [stored copy](../../LICENSE-CC-BY-NC-SA-4.0.txt) · [MIT OCW terms](https://ocw.mit.edu/terms/). See the [course README](../README.md) for conditions.

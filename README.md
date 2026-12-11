@@ -49,7 +49,7 @@ Cross-language implementations of the *same* problem are a deliberate goal. They
 | [09-experiments](09-experiments/README.md) | One question per experiment, with reproducibility details | README, no experiments yet |
 | [10-benchmarks-and-performance](10-benchmarks-and-performance/README.md) | Measured performance, with full environment documentation | README, no benchmarks yet |
 | [11-research-and-literature](11-research-and-literature/README.md) | Literature, research questions, hypotheses, reproduction studies | README |
-| [12-courses-and-learning-resources](12-courses-and-learning-resources/README.md) | Eight learning paths and trusted resources | README, one stored course (MIT 2.29) |
+| [12-courses-and-learning-resources](12-courses-and-learning-resources/README.md) | Eight learning paths and trusted resources | README, six stored MIT OCW courses |
 | [13-datasets-and-reference](13-datasets-and-reference/README.md) | Datasets, constants, standard test cases, provenance and checksums | README, no datasets yet |
 | [14-visualization-and-analysis](14-visualization-and-analysis/README.md) | Post-processing and scientific visualization | README |
 
@@ -193,7 +193,7 @@ Known limitations of the current state:
 
 - All content is documentation. No code has been run, so no accuracy, convergence or performance statement is made anywhere.
 - Textbook and documentation references were written from memory and the URLs have not all been opened. Verify before relying on them.
-- The MIT license covers the repository's own text and code, **except** the stored MIT OCW 2.29 course files (CC BY-NC-SA 4.0; see [Third-party material](#third-party-material-and-licences)). Other third-party datasets, meshes and figures added later keep their original licences, which must be recorded in their READMEs ([13](13-datasets-and-reference/README.md)).
+- The MIT license covers the repository's own text and code, **except** the stored MIT OCW course files in `12` (CC BY-NC-SA 4.0; see [Third-party material](#third-party-material-and-licences)). Other third-party datasets, meshes and figures added later keep their original licences, which must be recorded in their READMEs ([13](13-datasets-and-reference/README.md)).
 - Directory READMEs describe intended scope. Treat them as the specification that real work must meet.
 
 ## Maintenance checks
@@ -201,8 +201,8 @@ Known limitations of the current state:
 Run from the repository root:
 
 ```
-# every directory has exactly one README.md
-for d in $(find . -type d -not -path './.git*'); do
+# every tracked directory has exactly one README.md (git-ignored local-media/ is exempt)
+for d in $(git ls-files | xargs -n1 dirname | sort -u); do
   [ "$(ls "$d" | grep -c '^README.md$')" = 1 ] || echo "README problem: $d"
 done
 
@@ -236,7 +236,8 @@ The MIT license above is **excluded** from the following content. Each item's ow
 
 | Location | Material | Copyright | License | Conditions in brief |
 | --- | --- | --- | --- | --- |
-| [12-courses-and-learning-resources/mit-2-29-numerical-fluid-mechanics](12-courses-and-learning-resources/mit-2-29-numerical-fluid-mechanics/README.md) (all subdirectories) | MIT OpenCourseWare 2.29 *Numerical Fluid Mechanics*, Spring 2015 (Prof. Pierre Lermusiaux): 25 lecture PDFs, 6 problem sets, 2 quizzes, MATLAB scripts | © Massachusetts Institute of Technology | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) ([full text](12-courses-and-learning-resources/mit-2-29-numerical-fluid-mechanics/LICENSE-CC-BY-NC-SA-4.0.txt)) | Attribution required; **non-commercial use only**; adaptations must be shared under the same license |
+| [12-courses-and-learning-resources/mit-2-29-numerical-fluid-mechanics](12-courses-and-learning-resources/mit-2-29-numerical-fluid-mechanics/README.md) (all subdirectories) | MIT OpenCourseWare 2.29 *Numerical Fluid Mechanics*, Spring 2015 (Prof. Pierre Lermusiaux): 25 lecture PDFs, 6 problem sets, 2 quizzes, MATLAB scripts | © Massachusetts Institute of Technology | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) ([full text](12-courses-and-learning-resources/LICENSE-CC-BY-NC-SA-4.0.txt)) | Attribution required; **non-commercial use only**; adaptations must be shared under the same license |
+| [12-courses-and-learning-resources/mit-18-01sc-single-variable-calculus](12-courses-and-learning-resources/mit-18-01sc-single-variable-calculus/README.md), [mit-18-02sc-multivariable-calculus](12-courses-and-learning-resources/mit-18-02sc-multivariable-calculus/README.md), [mit-18-03sc-differential-equations](12-courses-and-learning-resources/mit-18-03sc-differential-equations/README.md), [mit-18-06sc-linear-algebra](12-courses-and-learning-resources/mit-18-06sc-linear-algebra/README.md), [mit-8-01sc-classical-mechanics](12-courses-and-learning-resources/mit-8-01sc-classical-mechanics/README.md) (all subdirectories) | MIT OpenCourseWare 18.01SC, 18.02SC, 18.03SC, 18.06SC and 8.01SC (2010–2016): course PDFs only (lecture notes, problem sets, exams, solutions, readings); videos and transcripts not included | © Massachusetts Institute of Technology | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) ([full text](12-courses-and-learning-resources/LICENSE-CC-BY-NC-SA-4.0.txt)) | Attribution required; **non-commercial use only**; adaptations must be shared under the same license |
 
 Rules for adding third-party files:
 

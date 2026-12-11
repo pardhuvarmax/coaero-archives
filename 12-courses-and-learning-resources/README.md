@@ -48,6 +48,15 @@ For each resource record: title, author or institution, URL or ISBN, level, whic
 | [MIT 18.03SC Differential Equations, Fall 2011](mit-18-03sc-differential-equations/README.md) (Mattuck, Miller, Orloff, Lewis) | Undergraduate | 1 (mathematics) | CC BY-NC-SA 4.0, **not** MIT |
 | [MIT 18.06SC Linear Algebra, Fall 2011](mit-18-06sc-linear-algebra/README.md) (Strang) | Undergraduate | 1 (mathematics) | CC BY-NC-SA 4.0, **not** MIT |
 | [MIT 8.01SC Classical Mechanics, Fall 2016](mit-8-01sc-classical-mechanics/README.md) (Chakrabarty, Dourmashkin et al.) | Undergraduate | 4 (physics foundations) | CC BY-NC-SA 4.0, **not** MIT |
+| [MIT 18.085 Computational Science and Engineering I, Fall 2008 (Strang)](mit-18-085-computational-science-and-engineering-i/README.md) | Graduate | 1 (mathematics), 3 (numerical methods) | CC BY-NC-SA 4.0, **not** MIT |
+| [MIT 18.086 Mathematical Methods for Engineers II, Spring 2006 (Strang)](mit-18-086-mathematical-methods-for-engineers-ii/README.md) | Graduate | 1 (mathematics), 3 (numerical methods) | CC BY-NC-SA 4.0, **not** MIT |
+| [MIT 18.335J Introduction to Numerical Methods, Spring 2019 (Johnson)](mit-18-335j-introduction-to-numerical-methods/README.md) | Graduate | 3 (numerical methods) | CC BY-NC-SA 4.0, **not** MIT |
+| [MIT 2.06 Fluid Dynamics, Spring 2013 (Varanasi)](mit-2-06-fluid-dynamics/README.md) | Undergraduate | 4 (fluid mechanics) | CC BY-NC-SA 4.0, **not** MIT |
+| [MIT 2.25 Advanced Fluid Mechanics, Fall 2013 (McKinley)](mit-2-25-advanced-fluid-mechanics/README.md) | Graduate | 4 (fluid mechanics) | CC BY-NC-SA 4.0, **not** MIT |
+| [MIT 16.100 Aerodynamics, Fall 2005 (Darmofal)](mit-16-100-aerodynamics/README.md) | Undergraduate | 4 (fluid mechanics) | CC BY-NC-SA 4.0, **not** MIT |
+| [MIT 16.120 Compressible Flow, Spring 2003 (Harris)](mit-16-120-compressible-flow/README.md) | Graduate | 4 (fluid mechanics) | CC BY-NC-SA 4.0, **not** MIT |
+| [MIT 16.13 Aerodynamics of Viscous Fluids, Fall 2003 (Drela, Merchant)](mit-16-13-aerodynamics-of-viscous-fluids/README.md) | Graduate | 4 (fluid mechanics) | CC BY-NC-SA 4.0, **not** MIT |
+| [MIT 8.03SC Physics III: Vibrations and Waves, Fall 2016 (Lee)](mit-8-03sc-vibrations-and-waves/README.md) | Undergraduate | 4 (physics foundations) | CC BY-NC-SA 4.0, **not** MIT |
 
 Third-party course files keep their own licence, which is stated in each course README. The shared licence text is [LICENSE-CC-BY-NC-SA-4.0.txt](LICENSE-CC-BY-NC-SA-4.0.txt). The MIT OCW courses here contain course PDFs only. Videos and transcripts were not stored.
 

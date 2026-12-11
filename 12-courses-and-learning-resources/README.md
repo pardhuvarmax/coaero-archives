@@ -60,6 +60,28 @@ For each resource record: title, author or institution, URL or ISBN, level, whic
 
 Third-party course files keep their own licence, which is stated in each course README. The shared licence text is [LICENSE-CC-BY-NC-SA-4.0.txt](LICENSE-CC-BY-NC-SA-4.0.txt). The MIT OCW courses here contain course PDFs only. Videos and transcripts were not stored.
 
+## CFD software learning resources (links only)
+
+Link-only entries. Their licences were not verified for redistribution, so none of this material is stored in the repository. Links last checked 2026-12-11 (HTTP response from the sandbox).
+
+| Resource | Covers | Notes |
+| --- | --- | --- |
+| [OpenFOAM Foundation resources](https://www.openfoam.org/resources/) | User guide, programmer's guide, tutorials | The software is GPLv3. The documentation licence was not checked |
+| [OpenFOAM user guide v11 (cfd.direct)](https://doc.cfd.direct/openfoam/user-guide-v11/) | Version-matched user guide for the `openfoam.def` image | Matches the container version in [07](../07-programming-and-computational-tools/containers/README.md) |
+| [cfd.direct OpenFOAM site](https://cfd.direct/openfoam/user-guide/) | Guide and training material | Check their terms before reuse |
+| [Ansys Learning, Innovation Courses](https://innovation.ansys.com/public) | Free Ansys Fluent and CFD video courses | Account may be needed. Ansys material is not redistributable. Link only |
+| [Ansys training center](https://www.ansys.com/training-center) | Paid and free Ansys training | Link only |
+| [SU2 tutorials](https://su2code.github.io/tutorials/home/) | SU2 cases, from laminar flat plate to airfoils | Matches the SU2 image in `containers/` |
+| [Gmsh reference manual](https://gmsh.info/doc/texinfo/gmsh.html) | Meshing, `.geo` scripting, Python API | Gmsh is GPL |
+| [NASA Turbulence Modeling Resource](https://turbmodels.larc.nasa.gov/) | Verification and validation cases for turbulence models | Not reachable from the sandbox when checked. Verify the link before use |
+
+Suggested order for practice (run in the containers, record results in [09](../09-experiments/README.md)):
+
+1. OpenFOAM lid-driven cavity (`icoFoam`), then `pitzDaily` (`simpleFoam`), from the tutorials bundled in `openfoam.sif`.
+2. Gmsh: build a 2D mesh from a `.geo` file and export `.su2`.
+3. SU2: an inviscid airfoil or channel case from the SU2 tutorials.
+4. Compare against reference data from [13](../13-datasets-and-reference/README.md). Label results verification or validation as described in [04](../04-fluid-dynamics-and-cfd/README.md).
+
 ## Documentation hubs
 
 - SciML: <https://docs.sciml.ai> · OpenFOAM: <https://www.openfoam.org> · SU2 tutorials: <https://su2code.github.io/tutorials/home/> · ParaView: <https://docs.paraview.org> · PETSc: <https://petsc.org/release/>

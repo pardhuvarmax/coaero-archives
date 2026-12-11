@@ -1,48 +1,86 @@
 # CoAero Archives
 
-A long-term knowledge, learning, simulation and research archive for **computational aerospace and scientific computing**.
+A long-term, *scientifically honest* archive for **computational aerospace and scientific computing**: mathematics and physics through numerical methods, CFD, aerospace systems and HPC, up to reproducible experiments and research. It is a computational workspace as well as a set of notes: code, configurations, results and their provenance live next to the documentation.
 
-CoAero Archives follows one progression:
+**Progression:** Mathematics → Physics → Computational methods → Scientific programming → CFD → Aerospace systems → HPC → Projects → Experiments → Research.
 
-**Mathematics → Physics → Computational methods → Scientific programming → CFD → Aerospace systems → HPC → Projects → Experiments → Research**
+This is **not** a programming-notes dump and not an archive of aerospace facts. The question behind every entry is: *how can this be modelled, simulated and checked?* At present (Stage 1) the repository contains the structure and documentation only. **No solver, experiment, benchmark or research result exists yet**, and none is claimed.
 
-It is a computational workspace as well as a set of notes. It records what was mathematically understood, computationally implemented, experimentally investigated and, where the evidence supports it, scientifically demonstrated.
+## Contents
 
-## Mission
-
-Build the ability to model, simulate and investigate aerospace and fluid-thermal systems computationally. That covers the equations, the numerical methods, the software, the performance engineering and the verification and validation needed to trust the results.
+- [Focus](#focus) · [Languages](#languages) · [Repository map](#repository-map) · [Layout](#layout)
+- [How the pieces connect](#how-the-pieces-connect) · [Quick start](#quick-start) · [Adding work](#adding-work)
+- [Reproducibility](#reproducibility-standard) · [Scientific integrity](#scientific-integrity) · [Data and file conventions](#data-and-file-conventions)
+- [Roadmap and status](#roadmap-and-status) · [Maintenance checks](#maintenance-checks) · [Related work](#related-work) · [License and citation](#license-and-citation)
 
 ## Focus
 
-- Computational fluid dynamics (incompressible, compressible, turbulent, reacting)
-- Numerical methods and scientific computing
-- Aerospace propulsion, high-speed flow and hypersonics
-- High-performance and GPU computing
-- Reproducible computational research
+- **CFD:** incompressible and compressible flow, turbulence (RANS/LES/DNS), shock capturing, solver development.
+- **Numerical methods:** FDM/FVM/FEM/spectral discretization, time integration, linear and nonlinear solvers, stability and convergence, verification and validation.
+- **Aerospace:** aerodynamics, flight and orbital mechanics, rocket and jet propulsion, turbomachinery, electric propulsion, hypersonics, thermal protection, aeroelasticity.
+- **HPC:** SIMD, OpenMP, MPI, CUDA, parallel solvers, strong/weak scaling, profiling.
+- **Adjacent areas** (structural mechanics, heat transfer, multiphysics, uncertainty quantification) are covered inside the existing directories, not in new top-level folders.
 
-## Primary languages
+## Languages
 
-**Julia**, **C++** and **Python** are first-class languages. They are documented together in [07-programming-and-computational-tools](07-programming-and-computational-tools/README.md) and used side by side in projects, experiments and benchmarks. Fortran is a secondary language, relevant for legacy scientific and HPC codes.
+**Julia, C++ and Python are first-class** and are documented together in [07-programming-and-computational-tools](07-programming-and-computational-tools/README.md). There are no per-language top-level directories. Fortran is secondary (legacy and HPC codes).
 
-## Navigation
+| Language | Role | Typical ecosystem |
+| --- | --- | --- |
+| Julia | Numerical experimentation, scientific modelling, differential equations | `LinearAlgebra`, SciML / `DifferentialEquations.jl`, `CUDA.jl`, `KernelAbstractions.jl`, `StaticArrays.jl`, `BenchmarkTools.jl` |
+| C++ | Performance-critical solvers, parallel and GPU computing | Eigen, PETSc, Kokkos, MPI, OpenMP, CUDA, HDF5, CMake |
+| Python | Analysis, automation, post-processing, visualization | NumPy, SciPy, Matplotlib, pandas, PyVista, mpi4py, h5py, Jupyter |
 
-| Directory | Purpose |
-| --- | --- |
-| [00-overview](00-overview/README.md) | Identity, conventions, reproducibility standards, roadmap |
-| [01-mathematics](01-mathematics/README.md) | Mathematical foundations |
-| [02-physics-and-engineering](02-physics-and-engineering/README.md) | Physical laws, constitutive relations, transport phenomena |
-| [03-computational-sciences](03-computational-sciences/README.md) | Numerical methods, solvers, verification and validation |
-| [04-fluid-dynamics-and-cfd](04-fluid-dynamics-and-cfd/README.md) | Fluid mechanics and computational fluid dynamics |
-| [05-aerospace-sciences](05-aerospace-sciences/README.md) | Aerospace systems modelled and simulated computationally |
-| [06-high-performance-computing](06-high-performance-computing/README.md) | Parallel and accelerated scientific computing |
-| [07-programming-and-computational-tools](07-programming-and-computational-tools/README.md) | Languages, libraries, simulation software, infrastructure |
-| [08-projects](08-projects/README.md) | Substantial solvers and engineering software |
-| [09-experiments](09-experiments/README.md) | Focused, reproducible computational investigations |
-| [10-benchmarks-and-performance](10-benchmarks-and-performance/README.md) | Measured performance evaluation |
-| [11-research-and-literature](11-research-and-literature/README.md) | Literature, research questions, hypotheses |
-| [12-courses-and-learning-resources](12-courses-and-learning-resources/README.md) | Learning paths and trusted resources |
-| [13-datasets-and-reference](13-datasets-and-reference/README.md) | Datasets, constants, test cases, provenance |
-| [14-visualization-and-analysis](14-visualization-and-analysis/README.md) | Post-processing and scientific visualization |
+Cross-language implementations of the *same* problem are a deliberate goal. They are compared for accuracy, memory behaviour, performance, development effort and scalability, and the comparisons are reported only with measured, documented numbers ([10](10-benchmarks-and-performance/README.md)). The tools in these tables are possibilities, not mandates for every project.
+
+## Repository map
+
+| Directory | Scope | Entries today |
+| --- | --- | --- |
+| [00-overview](00-overview/README.md) | Identity, conventions, reproducibility and integrity standards, roadmap | README |
+| [01-mathematics](01-mathematics/README.md) | Calculus, linear algebra, vector/tensor calculus, ODE/PDE, numerical analysis, probability, optimization, Fourier analysis, dimensional analysis | README |
+| [02-physics-and-engineering](02-physics-and-engineering/README.md) | Mechanics, thermodynamics, heat transfer, continuum and solid mechanics, combustion, gas dynamics, acoustics, electromagnetism, plasma, multiphysics | README |
+| [03-computational-sciences](03-computational-sciences/README.md) | Discretization, time integration, solvers, stability/convergence, meshing, UQ, inverse problems, V&V | README |
+| [04-fluid-dynamics-and-cfd](04-fluid-dynamics-and-cfd/README.md) | Navier-Stokes/Euler, pressure-velocity coupling, Riemann solvers, turbulence modelling, multiphase and reacting flow, FSI | README |
+| [05-aerospace-sciences](05-aerospace-sciences/README.md) | Aerodynamics, flight and orbital mechanics, propulsion, turbomachinery, hypersonics, structures, thermal protection | README |
+| [06-high-performance-computing](06-high-performance-computing/README.md) | Architecture, SIMD, OpenMP, MPI, GPU, domain decomposition, scaling, profiling | README |
+| [07-programming-and-computational-tools](07-programming-and-computational-tools/README.md) | Julia, C++, Python, Fortran; libraries; OpenFOAM, SU2, Gmsh, ParaView; infrastructure | README |
+| [08-projects](08-projects/README.md) | Substantial solvers and engineering software | README, no projects yet |
+| [09-experiments](09-experiments/README.md) | One question per experiment, with reproducibility details | README, no experiments yet |
+| [10-benchmarks-and-performance](10-benchmarks-and-performance/README.md) | Measured performance, with full environment documentation | README, no benchmarks yet |
+| [11-research-and-literature](11-research-and-literature/README.md) | Literature, research questions, hypotheses, reproduction studies | README |
+| [12-courses-and-learning-resources](12-courses-and-learning-resources/README.md) | Eight learning paths and trusted resources | README |
+| [13-datasets-and-reference](13-datasets-and-reference/README.md) | Datasets, constants, standard test cases, provenance and checksums | README, no datasets yet |
+| [14-visualization-and-analysis](14-visualization-and-analysis/README.md) | Post-processing and scientific visualization | README |
+
+## Layout
+
+```
+coaero-archives/
+├── README.md              this file
+├── CITATION.cff           citation metadata
+├── .gitignore  .editorconfig
+├── 00-overview/ … 14-visualization-and-analysis/     one README.md each
+└── (LICENSE: not yet added, pending the owner's choice)
+```
+
+Rules that keep the structure stable:
+
+- **Fifteen broad top-level directories, fixed.** New subdirectories appear only when real work needs them.
+- **Exactly one `README.md` per directory, and it is the only Markdown documentation file.** No `notes.md`, `concepts.md`, `index.md`, `overview.md`, `tutorial.md`, `report.md`, `documentation.md`, `research-notes.md`, `course-notes.md`, `CHANGELOG.md` or `CONTRIBUTING.md`.
+- **No placeholders:** no empty example projects, empty experiments or stub source files.
+
+Planned shape of real work, when it arrives:
+
+```
+08-projects/incompressible-cfd-solver/          09-experiments/lid-driven-cavity/
+├── README.md                                   ├── README.md
+├── julia/  cpp/  python/   (README each)       ├── implementation + configuration files
+├── tests/  configurations/                     └── results/
+├── results/  visualization/                        └── README.md
+```
+
+Only the pieces a project actually needs are created.
 
 ## How the pieces connect
 
@@ -57,40 +95,137 @@ Build the ability to model, simulate and investigate aerospace and fluid-thermal
 12 Learning ─► 11 Research ◄── 13 Data ──────┴──► 14 Visualization
 ```
 
-Learning material (01–07, 12) feeds implementation (08), investigation (09, 10) and research (11). Reference data (13) and visualization (14) support all of them.
+A topic is studied (01–05), implemented (08), probed with a focused experiment (09), measured (10), visualized (14) and, if it raises an open question, taken up as research (11). Reference data (13) feeds verification and validation throughout.
 
-## Scientific principles
+## Quick start
 
-- A simulation that runs is not a validated simulation. Verification (solving the equations correctly) and validation (solving the right equations) are kept separate.
-- Results are compared with analytical solutions, trusted benchmarks or experimental data where possible.
-- Numerical error and convergence behaviour are recorded.
-- Assumptions and limitations are stated openly.
-- Benchmark numbers, simulation outputs and research findings are never fabricated.
-- Published findings, personal interpretation and untested hypotheses are labelled as such.
+Reading needs nothing. To work in the repository:
 
-See [00-overview](00-overview/README.md) for the full conventions.
+```
+git clone git@github.com:pardhuvarmax/coaero-archives.git
+cd coaero-archives
+```
 
-## Repository rules
+Toolchain by language (install what the work at hand requires; every project README records exact versions):
 
-- Every directory has exactly one `README.md`, and it is the only Markdown documentation file.
-- Directories are added only when real work requires them. Projects and experiments are not created as empty placeholders.
-- Large generated data, binaries, build output and caches stay out of Git (see `.gitignore`).
+| Need | Tools |
+| --- | --- |
+| C++ | GCC or Clang with C++17/20, CMake ≥ 3.20 (OpenMP, MPI and CUDA as required) |
+| Julia | Julia 1.x; use a project environment (`julia --project`) |
+| Python | Python 3 with a virtual environment (`python3 -m venv .venv`) |
+| Visualization | ParaView (`pvbatch` for scripted rendering), or PyVista |
+| CFD software | OpenFOAM, SU2, Gmsh as needed for a given study |
 
-## Long-term direction
+Start reading at [00-overview](00-overview/README.md), then follow a learning path from [12-courses-and-learning-resources](12-courses-and-learning-resources/README.md).
 
-1. Foundations and conventions
-2. Computational foundations in Julia, C++ and Python
-3. Basic physical simulations checked against known solutions
-4. Aerospace computation: airfoils, compressible flow, nozzles, propulsion
-5. HPC: optimization, GPU, MPI, scaling
-6. Research: reproducing published methods and publishing reproducible work
+## Adding work
 
-The archive grows through scientific work, not through more folders.
+1. **Choose the right home.** A reusable solver or framework goes in `08-projects/<kebab-case-name>/`. A single question answered with a method goes in `09-experiments/<name>/`. A measurement study goes in `10-benchmarks-and-performance/<name>/`.
+2. **Create only the files you have.** Add a `README.md` to every directory you create.
+3. **Write the README to the home's template** ([08](08-projects/README.md), [09](09-experiments/README.md), [10](10-benchmarks-and-performance/README.md)): question, physics, equations, assumptions, numerical methods, configuration, environment, verification and validation, results, limitations.
+4. **Record how to reproduce:** exact commands, versions, seeds, configuration files.
+5. **Keep large output out of Git** and say how to regenerate it.
+6. **Run the [maintenance checks](#maintenance-checks)** before committing.
 
-## Status
+## Reproducibility standard
 
-Stage 1: structure and documentation. No projects, experiments or benchmarks have been added yet.
+Any committed result records:
 
-## Licensing and citation
+- software, compiler and library versions; hardware and operating system
+- simulation parameters, mesh resolution, boundary and initial conditions, numerical schemes
+- random seeds where applicable
+- the exact execution commands and the measurement procedure
 
-No license has been chosen yet, so no `LICENSE` file exists. Citation metadata is in [CITATION.cff](CITATION.cff).
+Configurations use `.toml`, `.yaml` or `.json`. Julia projects commit `Project.toml` and, when the exact environment matters, `Manifest.toml` (force-added; see `.gitignore`). Python projects pin dependencies. Where the same problem is solved in several languages, one shared input file should drive all of them.
+
+## Scientific integrity
+
+Entries carry an explicit category, and are never mixed:
+
+| Category | Meaning |
+| --- | --- |
+| Learning material | Understanding built from external sources |
+| Derivation | Mathematical development with stated assumptions |
+| Implementation | Code that runs (which is *not* evidence that it is correct) |
+| Experiment | One question, setup, observations, error and interpretation |
+| Benchmark | Measured performance with the full environment documented |
+| Validated result | Numerical evidence compared against a trusted reference |
+| Hypothesis | Untested idea |
+
+Principles:
+
+- **Verification and validation are different.** Verification asks whether the equations are solved correctly (order of accuracy, grid convergence, manufactured solutions, conservation checks). Validation asks whether the right equations are solved (comparison with benchmarks or experiment).
+- A simulation that runs is not validated, and a good-looking contour plot is not proof of a correct solver.
+- Convergence behaviour and numerical error are recorded, not just final fields.
+- Assumptions and limitations are stated in the same README as the result.
+- **Nothing is fabricated:** no benchmark numbers, simulation outputs, publications or validation claims. Generated visualizations are never presented as experimental evidence.
+- Observations are separated from conclusions; published findings, interpretation and hypotheses are labelled differently ([11](11-research-and-literature/README.md)).
+- Results are reproducible per recorded environment. Chaotic or order-dependent systems are noted as such.
+
+## Data and file conventions
+
+| Content | Formats |
+| --- | --- |
+| Source | `.jl` · `.cpp` `.hpp` `.h` · `.py` · `.ipynb` |
+| Configuration | `.toml` `.yaml` `.json` |
+| Tables, performance measurements | `.csv` `.json` |
+| Scientific datasets | `.h5` `.hdf5` |
+| Visualization data | `.vtk` `.vtu` `.vtp` `.xdmf` |
+| Meshes | `.msh` `.su2` `.cgns` |
+| Figures | `.png` `.svg` `.pdf` |
+
+`.gitignore` excludes build directories, compiled binaries, caches, virtual environments, profiler output, simulation scratch and large scientific data formats. Curated small files can be added with `git add -f`, and datasets that need versioning should use external storage or Git LFS. For every external dataset, record source, licence, format, provenance and a SHA-256 checksum ([13](13-datasets-and-reference/README.md)).
+
+## Roadmap and status
+
+| Stage | Goal | Status |
+| --- | --- | --- |
+| 1 | Foundations: structure, conventions, learning paths | **Current.** Structure and READMEs in place |
+| 2 | Computational foundations: mathematics, Julia/C++/Python, numerical methods | Not started |
+| 3 | Physical simulation: flow and heat transfer checked against known solutions | Not started |
+| 4 | Aerospace computation: airfoils, compressible flow, nozzles, propulsion, high-speed flow | Not started |
+| 5 | HPC: optimization, GPU, MPI, parallel solvers, scaling | Not started |
+| 6 | Research: reproducing published methods, original reproducible work | Not started |
+
+Candidate first work: lid-driven cavity and Taylor-Green vortex (incompressible verification), Sod shock tube (compressible verification), a 1D quasi-nozzle model, and a Julia/C++/Python comparison of one of them. These are intentions, not results.
+
+Known limitations of the current state:
+
+- All content is documentation. No code has been run, so no accuracy, convergence or performance statement is made anywhere.
+- Textbook and documentation references were written from memory and the URLs have not all been opened. Verify before relying on them.
+- No licence has been selected, so default copyright applies until a `LICENSE` is added.
+- Directory READMEs describe intended scope. Treat them as the specification that real work must meet.
+
+## Maintenance checks
+
+Run from the repository root:
+
+```
+# every directory has exactly one README.md
+for d in $(find . -type d -not -path './.git*'); do
+  [ "$(ls "$d" | grep -c '^README.md$')" = 1 ] || echo "README problem: $d"
+done
+
+# no Markdown file other than README.md
+find . -name '*.md' -not -name README.md -not -path './.git/*'
+
+# relative links resolve
+python3 - <<'EOF'
+import re, os, glob
+for f in glob.glob('**/*.md', recursive=True):
+    for m in re.finditer(r'\]\(([^)#]+)(#[^)]*)?\)', open(f).read()):
+        t = m.group(1)
+        if not t.startswith(('http', 'mailto')) and not os.path.exists(os.path.normpath(os.path.join(os.path.dirname(f), t))):
+            print('broken link:', f, '->', t)
+EOF
+```
+
+All three print nothing when the repository is consistent.
+
+## Related work
+
+[`n-body`](https://doi.org/10.5281/zenodo.24866500) is a separate, completed repository (C++20/OpenMP direct and Barnes-Hut N-body solvers, with a validated accuracy and scaling study). It is not part of this archive, and nothing from it is reproduced here. Its measured results live in its own repository.
+
+## License and citation
+
+No license has been chosen yet, so no `LICENSE` file exists. Citation metadata is in [`CITATION.cff`](CITATION.cff), which GitHub shows as "Cite this repository". It will gain a `license` field, a version and a DOI once those exist.

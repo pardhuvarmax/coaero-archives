@@ -68,7 +68,7 @@ coaero-archives/
 
 Rules that keep the structure stable:
 
-- **Fifteen broad top-level directories, fixed.** New subdirectories appear only when real work needs them.
+- **Sixteen broad top-level directories (00–15), fixed.** New subdirectories appear only when real work needs them.
 - **Exactly one `README.md` per directory, and it is the only Markdown documentation file.** No `notes.md`, `concepts.md`, `index.md`, `overview.md`, `tutorial.md`, `report.md`, `documentation.md`, `research-notes.md`, `course-notes.md`, `CHANGELOG.md` or `CONTRIBUTING.md`.
 - **No placeholders:** no empty example projects, empty experiments or stub source files.
 

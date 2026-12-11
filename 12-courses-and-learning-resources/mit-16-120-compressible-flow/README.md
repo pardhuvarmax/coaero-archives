@@ -37,7 +37,7 @@ The course begins with the basics of compressible fluid dynamics, including gove
 
 - Source: OCW offline course download <https://ocw.mit.edu/courses/16-120-compressible-flow-spring-2003/16.120-spring-2003.zip>, retrieved 2026-12-11.
 - Zip size 10,938,908 bytes, SHA-256 `885384e20e77bc5033b8061ddc3f0511bada8f5fba25ce5c52198e9cd233cb34`.
-- The original OCW download is kept locally in this course's `local-media/` directory. It is git-ignored and never committed, so it exists only on machines where it was placed there.
+- The original OCW download is kept locally in this course's `local-media/` directory. It is git-ignored and never committed, so it exists only on machines where it was placed there. This course has no lecture videos in the download.
 - Only documents were kept (PDFs: lecture notes, problem sets, exams, solutions, readings). Everything else in the download was left out: lecture-video transcripts and captions, the OCW web pages and scripts, images and Java applets.
 
 What was left out of the PDFs:

@@ -99,9 +99,6 @@ runs/
 *.npy
 *.npz
 
-# --- Local-only media (original course downloads, videos, transcripts, images) ---
-local-media/
-
 # --- Container images (build from containers/*.def) ---
 *.sif
 *.simg
@@ -114,6 +111,12 @@ local-media/
 *.tar.gz
 *.tgz
 *.7z
+
+# --- Local-only media (original course downloads, videos, transcripts, images) ---
+# Everything inside local-media/ is ignored except its README.md index.
+# Keep these rules after the archive exceptions above so they take precedence.
+**/local-media/*
+!**/local-media/README.md
 
 # --- Secrets ---
 .env

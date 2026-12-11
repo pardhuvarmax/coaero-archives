@@ -45,7 +45,7 @@ This calculus course covers differentiation and integration of functions of one 
 - Zip size 144,257,022 bytes, SHA-256 `28928d200c609168daca4f73dc3ab08483c532d4a26280bf1c18470ea0c7fc39`.
 - Only documents were kept (PDFs: lecture notes, problem sets, exams, solutions, readings). Everything else in the download was left out: lecture-video transcripts and captions, the OCW web pages and scripts, images and Java applets.
 
-- The original OCW download is kept locally in this course's `local-media/` directory. It is git-ignored and never committed, so it exists only on machines where it was placed there.
+- The original OCW download is kept locally in this course's [`local-media/`](local-media/README.md) directory, together with the video transcripts. Only that directory's README (an index of the lecture videos with YouTube links) is tracked. The zip and transcripts are git-ignored and exist only on machines where they were placed.
 
 What was left out of the PDFs:
 - 352 × video transcripts (incl. translated)

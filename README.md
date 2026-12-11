@@ -201,7 +201,7 @@ Known limitations of the current state:
 Run from the repository root:
 
 ```
-# every tracked directory has exactly one README.md (git-ignored local-media/ is exempt)
+# every tracked directory has exactly one README.md (a course's local-media/ holds one tracked README.md and git-ignored files)
 for d in $(git ls-files | xargs -n1 dirname | sort -u); do
   [ "$(ls "$d" | grep -c '^README.md$')" = 1 ] || echo "README problem: $d"
 done

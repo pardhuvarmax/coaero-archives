@@ -40,7 +40,7 @@ This graduate-level course is a continuation of Mathematical Methods for Enginee
 
 - Source: OCW offline course download <https://ocw.mit.edu/courses/18-086-mathematical-methods-for-engineers-ii-spring-2006/18.086-spring-2006.zip>, retrieved 2026-12-11.
 - Zip size 19,803,476 bytes, SHA-256 `b6e09d5a4a380bc7213c4697218e747a977aee99b285a37be462c76f665575c1`.
-- The original OCW download is kept locally in this course's `local-media/` directory. It is git-ignored and never committed, so it exists only on machines where it was placed there.
+- The original OCW download is kept locally in this course's [`local-media/`](local-media/README.md) directory, together with the video transcripts. Only that directory's README (an index of the lecture videos with YouTube links) is tracked. The zip and transcripts are git-ignored and exist only on machines where they were placed.
 - Only documents were kept (PDFs: lecture notes, problem sets, exams, solutions, readings). Everything else in the download was left out: lecture-video transcripts and captions, the OCW web pages and scripts, images and Java applets.
 
 What was left out of the PDFs:

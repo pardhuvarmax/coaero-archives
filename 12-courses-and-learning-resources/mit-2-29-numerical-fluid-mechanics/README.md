@@ -48,7 +48,7 @@ The course also had recitations, a final project and student project presentatio
 7. **Geometry and other methods (L19–22):** grid generation, finite volumes on complex geometries, finite elements (continuous and discontinuous Galerkin), spectral methods, boundary-element and panel methods.
 8. **Turbulence (L23–25):** turbulence models and numerical simulation.
 
-- The original OCW download is kept locally in this course's `local-media/` directory. It is git-ignored and never committed, so it exists only on machines where it was placed there.
+- The original OCW download is kept locally in this course's `local-media/` directory. It is git-ignored and never committed, so it exists only on machines where it was placed there. This course has no lecture videos in the download.
 
 ## How it maps to this archive
 

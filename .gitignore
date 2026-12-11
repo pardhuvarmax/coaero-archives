@@ -101,6 +101,8 @@ runs/
 
 # --- Archives ---
 *.zip
+# Third-party course archives that are stored deliberately
+!12-courses-and-learning-resources/**/*.zip
 *.tar
 *.tar.gz
 *.tgz

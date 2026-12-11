@@ -38,6 +38,14 @@ For each resource record: title, author or institution, URL or ISBN, level, whic
 7. G. Hager and G. Wellein, *Introduction to HPC for Scientists and Engineers*; D. B. Kirk and W. W. Hwu, *Programming Massively Parallel Processors*
 8. See [11](../11-research-and-literature/README.md)
 
+## Course materials stored in this repository
+
+| Course | Level | Paths | Licence |
+| --- | --- | --- | --- |
+| [MIT 2.29 Numerical Fluid Mechanics, Spring 2015](mit-2-29-numerical-fluid-mechanics/README.md) (Lermusiaux; 25 lectures, 6 problem sets, 2 quizzes, MATLAB scripts) | Graduate | 3 (numerical methods), 5 (CFD) | CC BY-NC-SA 4.0, **not** MIT |
+
+Third-party course files keep their own licence, which is stated in the course README.
+
 ## Documentation hubs
 
 - SciML: <https://docs.sciml.ai> · OpenFOAM: <https://www.openfoam.org> · SU2 tutorials: <https://su2code.github.io/tutorials/home/> · ParaView: <https://docs.paraview.org> · PETSc: <https://petsc.org/release/>

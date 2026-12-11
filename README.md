@@ -11,7 +11,7 @@ This is **not** a programming-notes dump and not an archive of aerospace facts. 
 - [Focus](#focus) · [Languages](#languages) · [Repository map](#repository-map) · [Layout](#layout)
 - [How the pieces connect](#how-the-pieces-connect) · [Quick start](#quick-start) · [Adding work](#adding-work)
 - [Reproducibility](#reproducibility-standard) · [Scientific integrity](#scientific-integrity) · [Data and file conventions](#data-and-file-conventions)
-- [Roadmap and status](#roadmap-and-status) · [Maintenance checks](#maintenance-checks) · [Related work](#related-work) · [License and citation](#license-and-citation)
+- [Roadmap and status](#roadmap-and-status) · [Maintenance checks](#maintenance-checks) · [Related work](#related-work) · [License and citation](#license-and-citation) · [Third-party material](#third-party-material-and-licences)
 
 ## Focus
 
@@ -49,7 +49,7 @@ Cross-language implementations of the *same* problem are a deliberate goal. They
 | [09-experiments](09-experiments/README.md) | One question per experiment, with reproducibility details | README, no experiments yet |
 | [10-benchmarks-and-performance](10-benchmarks-and-performance/README.md) | Measured performance, with full environment documentation | README, no benchmarks yet |
 | [11-research-and-literature](11-research-and-literature/README.md) | Literature, research questions, hypotheses, reproduction studies | README |
-| [12-courses-and-learning-resources](12-courses-and-learning-resources/README.md) | Eight learning paths and trusted resources | README |
+| [12-courses-and-learning-resources](12-courses-and-learning-resources/README.md) | Eight learning paths and trusted resources | README, one stored course (MIT 2.29) |
 | [13-datasets-and-reference](13-datasets-and-reference/README.md) | Datasets, constants, standard test cases, provenance and checksums | README, no datasets yet |
 | [14-visualization-and-analysis](14-visualization-and-analysis/README.md) | Post-processing and scientific visualization | README |
 
@@ -193,7 +193,7 @@ Known limitations of the current state:
 
 - All content is documentation. No code has been run, so no accuracy, convergence or performance statement is made anywhere.
 - Textbook and documentation references were written from memory and the URLs have not all been opened. Verify before relying on them.
-- The MIT license covers the repository's own text and code. Third-party datasets, meshes and figures added later keep their original licences, which must be recorded in their READMEs ([13](13-datasets-and-reference/README.md)).
+- The MIT license covers the repository's own text and code, **except** the stored MIT OCW 2.29 course files (CC BY-NC-SA 4.0; see [Third-party material](#third-party-material-and-licences)). Other third-party datasets, meshes and figures added later keep their original licences, which must be recorded in their READMEs ([13](13-datasets-and-reference/README.md)).
 - Directory READMEs describe intended scope. Treat them as the specification that real work must meet.
 
 ## Maintenance checks
@@ -228,4 +228,19 @@ All three print nothing when the repository is consistent.
 
 ## License and citation
 
-MIT (see [`LICENSE`](LICENSE)) for the code and documentation in this repository. Third-party material keeps its own licence. Citation metadata is in [`CITATION.cff`](CITATION.cff), which GitHub shows as "Cite this repository". It will gain a version and a DOI once those exist.
+**Repository license: MIT** (see [`LICENSE`](LICENSE)). It covers the code, documentation and configuration written for this repository. It does **not** cover third-party material, which is listed in the next section and keeps its own license. Citation metadata is in [`CITATION.cff`](CITATION.cff), which GitHub shows as "Cite this repository". It will gain a version and a DOI once those exist.
+
+## Third-party material and licences
+
+The MIT license above is **excluded** from the following content. Each item's own README states its license, copyright holder and conditions.
+
+| Location | Material | Copyright | License | Conditions in brief |
+| --- | --- | --- | --- | --- |
+| [12-courses-and-learning-resources/mit-2-29-numerical-fluid-mechanics](12-courses-and-learning-resources/mit-2-29-numerical-fluid-mechanics/README.md) (all subdirectories) | MIT OpenCourseWare 2.29 *Numerical Fluid Mechanics*, Spring 2015 (Prof. Pierre Lermusiaux): 25 lecture PDFs, 6 problem sets, 2 quizzes, MATLAB scripts | © Massachusetts Institute of Technology | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) ([full text](12-courses-and-learning-resources/mit-2-29-numerical-fluid-mechanics/LICENSE-CC-BY-NC-SA-4.0.txt)) | Attribution required; **non-commercial use only**; adaptations must be shared under the same license |
+
+Rules for adding third-party files:
+
+- Record the source, copyright holder, license, retrieval date and any changes in the README of the directory that holds them.
+- Keep them in their own directory so the license boundary is clear, and do not mix them with MIT-licensed work.
+- Check that the license permits redistribution before committing. Where it does not, link to the source instead.
+- Because the course material is non-commercial and share-alike, this repository as a whole is not offered for commercial reuse of that directory, even though the rest is MIT.

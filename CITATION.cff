@@ -7,6 +7,7 @@ authors:
     given-names: Pardhu Sri Rushi Varma
     orcid: "https://orcid.org/0009-0005-3251-9944"
 repository-code: "https://github.com/pardhuvarmax/coaero-archives"
+license: MIT
 keywords:
   - computational aerospace
   - scientific computing
@@ -17,4 +18,4 @@ abstract: >-
   A long-term archive for computational aerospace and scientific computing, organised from
   mathematical and physical foundations through numerical methods, CFD, aerospace systems and HPC
   to reproducible experiments and research. Primary languages: Julia, C++ and Python.
-# TODO(owner): add `license` once a license is chosen, and `version`/`date-released` at first release.
+# TODO(owner): add `version`/`date-released` at first release.

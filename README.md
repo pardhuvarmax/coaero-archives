@@ -58,10 +58,10 @@ Cross-language implementations of the *same* problem are a deliberate goal. They
 ```
 coaero-archives/
 ├── README.md              this file
+├── LICENSE                MIT
 ├── CITATION.cff           citation metadata
 ├── .gitignore  .editorconfig
 ├── 00-overview/ … 14-visualization-and-analysis/     one README.md each
-└── (LICENSE: not yet added, pending the owner's choice)
 ```
 
 Rules that keep the structure stable:
@@ -193,7 +193,7 @@ Known limitations of the current state:
 
 - All content is documentation. No code has been run, so no accuracy, convergence or performance statement is made anywhere.
 - Textbook and documentation references were written from memory and the URLs have not all been opened. Verify before relying on them.
-- No licence has been selected, so default copyright applies until a `LICENSE` is added.
+- The MIT license covers the repository's own text and code. Third-party datasets, meshes and figures added later keep their original licences, which must be recorded in their READMEs ([13](13-datasets-and-reference/README.md)).
 - Directory READMEs describe intended scope. Treat them as the specification that real work must meet.
 
 ## Maintenance checks
@@ -228,4 +228,4 @@ All three print nothing when the repository is consistent.
 
 ## License and citation
 
-No license has been chosen yet, so no `LICENSE` file exists. Citation metadata is in [`CITATION.cff`](CITATION.cff), which GitHub shows as "Cite this repository". It will gain a `license` field, a version and a DOI once those exist.
+MIT (see [`LICENSE`](LICENSE)) for the code and documentation in this repository. Third-party material keeps its own licence. Citation metadata is in [`CITATION.cff`](CITATION.cff), which GitHub shows as "Cite this repository". It will gain a version and a DOI once those exist.

@@ -1,0 +1,56 @@
+Bootstrap: docker
+From: buildpack-deps:jammy-curl
+
+# SU2 (https://su2code.github.io) built from a pinned release tag with MPI.
+# Build: apptainer build su2.sif su2.def
+# Change SU2_VERSION to build another release, then update containers/README.md.
+# Ubuntu 22.04 (Python 3.10) is used because the Meson bundled with SU2 8.0.x needs
+# distutils, which Python 3.12 (Ubuntu 24.04) no longer provides.
+
+%labels
+    Project coaero-archives
+    Software SU2
+    Version 8.0.1
+
+%post
+    export DEBIAN_FRONTEND=noninteractive
+    # Use HTTPS for apt so builds also work on networks that block plain HTTP.
+    # (The buildpack-deps base image already includes ca-certificates and curl.)
+    for f in /etc/apt/sources.list /etc/apt/sources.list.d/*.sources; do
+        [ -f "$f" ] && sed -i 's|http://|https://|g' "$f"
+    done
+    export SU2_VERSION=8.0.1
+    apt-get update
+    apt-get install -y --no-install-recommends \
+        build-essential git ca-certificates python3 python3-distutils python3-numpy python3-scipy \
+        openmpi-bin libopenmpi-dev pkg-config
+    # Build in the image's own filesystem, not /tmp (which is shared with the host during builds).
+    rm -rf /opt/su2-src
+    git clone --depth 1 --branch v${SU2_VERSION} https://github.com/su2code/SU2.git /opt/su2-src
+    cd /opt/su2-src
+    ./meson.py build -Dwith-mpi=enabled -Denable-pywrapper=false --prefix=/opt/su2
+    ./ninja -C build install
+    cd /
+    rm -rf /opt/su2-src
+    apt-get purge -y git build-essential libopenmpi-dev pkg-config
+    apt-get autoremove -y
+    apt-get clean
+    rm -rf /var/lib/apt/lists/*
+
+%environment
+    export SU2_HOME=/opt/su2
+    export SU2_RUN=/opt/su2/bin
+    export PATH=/opt/su2/bin:$PATH
+    export PYTHONPATH=/opt/su2/bin:$PYTHONPATH
+    export LC_ALL=C
+
+%runscript
+    # apptainer run su2.sif SU2_CFD config.cfg
+    # mpirun -n 4 apptainer run su2.sif SU2_CFD config.cfg
+    exec "$@"
+
+%test
+    SU2_CFD --help | head -n 3
+
+%help
+    SU2 8.0.1 with MPI. Run: apptainer run su2.sif SU2_CFD config.cfg

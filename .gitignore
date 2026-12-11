@@ -102,6 +102,10 @@ runs/
 # --- Local-only media (original course downloads, videos, transcripts, images) ---
 local-media/
 
+# --- Container images (build from containers/*.def) ---
+*.sif
+*.simg
+
 # --- Archives ---
 *.zip
 # Third-party course archives that are stored deliberately

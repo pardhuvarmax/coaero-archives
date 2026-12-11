@@ -1,0 +1,30 @@
+Bootstrap: docker
+From: openfoam/openfoam11-paraview510:11
+
+# OpenFOAM 11 (The OpenFOAM Foundation, https://openfoam.org) with ParaView 5.10, built
+# from the Foundation's official Docker image (pinned to tag 11). The Foundation's apt
+# repository redirects package downloads to plain HTTP, so the image is used instead.
+# Build: apptainer build openfoam.sif openfoam.def
+
+%labels
+    Project coaero-archives
+    Software OpenFOAM
+    Version 11
+    Distribution openfoam.org
+    BaseImage openfoam/openfoam11-paraview510:11
+
+%environment
+    export LC_ALL=C
+
+%runscript
+    # Run any command inside the OpenFOAM environment, e.g.
+    #   apptainer run openfoam.sif blockMesh
+    exec /bin/bash -c '. /opt/openfoam11/etc/bashrc && exec "$@"' bash "$@"
+
+%test
+    /bin/bash -c '. /opt/openfoam11/etc/bashrc && echo "OpenFOAM $WM_PROJECT_VERSION" && command -v simpleFoam && command -v blockMesh'
+
+%help
+    OpenFOAM 11 (OpenFOAM Foundation) with ParaView 5.10. Run commands with:
+        apptainer run openfoam.sif <command>
+    Run from a directory under $HOME (or add --bind) so the case files are visible.

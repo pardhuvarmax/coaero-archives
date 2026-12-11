@@ -1,0 +1,37 @@
+Bootstrap: docker
+From: buildpack-deps:noble-curl
+
+# Gmsh mesh generator (https://gmsh.info) from the Ubuntu 24.04 package archive.
+# Build: apptainer build gmsh.sif gmsh.def
+
+%labels
+    Project coaero-archives
+    Software Gmsh
+    Source ubuntu-24.04-apt
+
+%post
+    export DEBIAN_FRONTEND=noninteractive
+    # Use HTTPS for apt so builds also work on networks that block plain HTTP.
+    # (The buildpack-deps base image already includes ca-certificates and curl.)
+    for f in /etc/apt/sources.list /etc/apt/sources.list.d/*.sources; do
+        [ -f "$f" ] && sed -i 's|http://|https://|g' "$f"
+    done
+    apt-get update
+    apt-get install -y --no-install-recommends gmsh python3-gmsh
+    apt-get clean
+    rm -rf /var/lib/apt/lists/*
+
+%environment
+    export LC_ALL=C
+
+%runscript
+    # apptainer run gmsh.sif -3 case.geo -o case.msh
+    exec gmsh "$@"
+
+%test
+    gmsh --version
+    python3 -c "import gmsh; print('gmsh python api', gmsh.__version__)"
+
+%help
+    Gmsh command-line and Python API. Run: apptainer run gmsh.sif -3 case.geo -o case.msh
+    Use "apptainer exec gmsh.sif python3 script.py" for the Python API.

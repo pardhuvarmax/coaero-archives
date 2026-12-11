@@ -60,6 +60,9 @@ Domain directories (01–07) document scope; your own work lives in subdirectori
 | Reusable solvers and software | `08-projects/<name>/` | `08-projects/incompressible-cfd-solver/` |
 | Measured performance | `10-benchmarks-and-performance/<name>/` | `10-benchmarks-and-performance/julia-cpp-python-heat-solver/` |
 | Notes on a paper, reproductions, research questions | `11-research-and-literature/<topic>/` | `11-research-and-literature/lid-driven-cavity-reproduction/` |
+| Simulation cases (configuration, run scripts, small results) | `09-experiments/<name>/` for a question, `08-projects/<name>/` inside a solver project | `09-experiments/sod-shock-tube/` |
+| Small meshes and geometry (large ones are linked, not stored) | `13-datasets-and-reference/<name>/` with provenance | `13-datasets-and-reference/naca0012-meshes/` |
+| Container definitions for reproducible tool environments | `07-programming-and-computational-tools/containers/` | `containers/openfoam.def` |
 | Figures and post-processing tools | Next to the result they come from, or `14-visualization-and-analysis/<name>/` | |
 
 Other people's material is kept apart: courses and papers go in `12` and `11`, data in `13`, each with its licence recorded (see [third-party material](../README.md#third-party-material-and-licences)). Keep your own solutions and notes out of third-party directories.

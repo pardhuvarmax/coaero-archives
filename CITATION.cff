@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it using the metadata below."
+title: "CoAero Archives"
+type: software
+repository-code: "https://github.com/pardhuvarmax/coaero-archives"
+authors:
+  # TODO(owner): confirm the author name and add ORCID/affiliation if desired.
+  - name: "PardhuVarma Konduru"
+# TODO(owner): add `license` once a license is chosen, and `version`/`date-released` at first release.

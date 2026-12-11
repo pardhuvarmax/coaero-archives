@@ -1,0 +1,112 @@
+# --- OS / editors ---
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.vscode/
+.idea/
+
+# --- C / C++ ---
+build/
+build-*/
+cmake-build-*/
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+compile_commands.json
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.so.*
+*.dylib
+*.dll
+*.exe
+*.out
+*.gch
+*.pch
+.cache/
+
+# --- Fortran ---
+*.mod
+*.smod
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+
+# --- Julia ---
+*.jl.cov
+*.jl.*.cov
+*.jl.mem
+# Manifest.toml is ignored by default for libraries; commit it deliberately
+# in a project/experiment directory when the exact environment must be reproduced
+# (remove this rule or use `git add -f`).
+Manifest.toml
+deps/deps.jl
+docs/build/
+
+# --- GPU / profiling ---
+*.nsys-rep
+*.ncu-rep
+*.qdrep
+*.sqlite
+perf.data*
+callgrind.out.*
+gmon.out
+*.prof
+
+# --- Simulation outputs and scratch (regenerate; do not commit) ---
+# Keep small curated results by placing them in a `results/` directory and
+# force-adding specific files (`git add -f`), or document how to regenerate them.
+postProcessing/
+processor*/
+VTK/
+*.foam
+*.log
+*.restart
+restart*.dat
+checkpoint*/
+scratch/
+tmp/
+output/
+runs/
+
+# Large scientific data (use external storage or Git LFS instead)
+*.h5
+*.hdf5
+*.nc
+*.cgns
+*.vtu
+*.vtp
+*.vtk
+*.xdmf
+*.pvd
+*.pvtu
+*.npy
+*.npz
+
+# --- Archives ---
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+
+# --- Secrets ---
+.env
+*.pem
+*.key

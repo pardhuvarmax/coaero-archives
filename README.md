@@ -115,7 +115,7 @@ nix develop path:.        # enter the shell (flakes enabled)
 jupyter lab               # for the study notebooks
 ```
 
-Use `path:.` rather than a bare `nix develop`: this repository uses SHA-256 Git object format, which Nix's Git fetcher cannot open. OpenFOAM and SU2 are not in the flake. Use the [Apptainer definitions](07-programming-and-computational-tools/containers/README.md). The flake has been tested on x86_64 Linux only (Python, Julia, GCC, gfortran, CMake, Open MPI and Gmsh start, and the Lecture 1 notebook runs). It keeps Jupyter kernels in `.jupyter/` (git-ignored) so a global kernel from another environment cannot shadow the shell's Python. macOS and aarch64 are untested.
+Use `path:.` rather than a bare `nix develop`: this repository uses SHA-256 Git object format, which Nix's Git fetcher cannot open. With [direnv](https://direnv.net), the root `.envrc` loads the shell automatically when you `cd` into the repository. Run `direnv allow` once to trust it. [nix-direnv](https://github.com/nix-community/nix-direnv) is recommended to cache the environment. OpenFOAM and SU2 are not in the flake. Use the [Apptainer definitions](07-programming-and-computational-tools/containers/README.md). The flake has been tested on x86_64 Linux only (Python, Julia, GCC, gfortran, CMake, Open MPI and Gmsh start, and the Lecture 1 notebook runs). It keeps Jupyter kernels in `.jupyter/` (git-ignored) so a global kernel from another environment cannot shadow the shell's Python. macOS and aarch64 are untested.
 
 Toolchain by language (install what the work at hand requires; every project README records exact versions):
 

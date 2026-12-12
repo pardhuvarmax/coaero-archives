@@ -67,7 +67,7 @@ BLAS, LAPACK, Eigen, PETSc, Trilinos, Kokkos, SciML, `CUDA.jl`, mpi4py, HDF5, VT
 
 ## Development infrastructure
 
-Linux and shell scripting; Git/GitHub; GCC and Clang; CMake; Julia package environments; Python virtual environments; debuggers and profilers; containers for reproducible environments (Apptainer definitions for OpenFOAM, Gmsh and SU2 are in [containers](containers/README.md)).
+Linux and shell scripting; Git/GitHub; GCC and Clang; CMake; Julia package environments; Python virtual environments; debuggers and profilers; a Nix flake at the repository root for the development shell (Python, Julia, C++/Fortran, MPI, Gmsh); containers for reproducible environments (Apptainer definitions for OpenFOAM, Gmsh and SU2 are in [containers](containers/README.md)).
 
 ## Conventions
 

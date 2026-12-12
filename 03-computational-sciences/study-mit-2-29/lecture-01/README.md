@@ -47,7 +47,7 @@ The convective term (v·∇)v multiplies the unknown by its own derivative. That
 
 ## Notebook results
 
-Recorded from one run on 2026-12-12: Python 3.15, numpy 2.5.5, matplotlib 3.11.2, central differences on a periodic grid, ν = 0.05. These are verification results only.
+Recorded on 2026-12-12 by executing the notebook inside the repository's Nix shell (`nix develop path:.`): Python 3.13.18, numpy 2.5.4, central differences on a periodic grid, ν = 0.05. The same numbers came out of an earlier run with Python 3.15 and numpy 2.5.5. These are verification results only.
 
 | N | max residual of the exact solution | Observed order |
 | --- | --- | --- |

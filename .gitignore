@@ -122,3 +122,9 @@ runs/
 .env
 *.pem
 *.key
+
+# --- Nix / direnv ---
+.direnv/
+.jupyter/
+result
+result-*

@@ -108,13 +108,22 @@ git clone git@github.com:pardhuvarmax/coaero-archives.git
 cd coaero-archives
 ```
 
+**Reproducible environment with Nix (recommended).** The root [`flake.nix`](flake.nix) provides Python 3.13 (NumPy, SciPy, SymPy, pandas, Matplotlib, h5py, JupyterLab), Julia, GCC/gfortran, CMake, Ninja, GDB, Open MPI, HDF5 and Gmsh, with the exact versions pinned in `flake.lock`:
+
+```
+nix develop path:.        # enter the shell (flakes enabled)
+jupyter lab               # for the study notebooks
+```
+
+Use `path:.` rather than a bare `nix develop`: this repository uses SHA-256 Git object format, which Nix's Git fetcher cannot open. OpenFOAM and SU2 are not in the flake. Use the [Apptainer definitions](07-programming-and-computational-tools/containers/README.md). The flake has been tested on x86_64 Linux only (Python, Julia, GCC, gfortran, CMake, Open MPI and Gmsh start, and the Lecture 1 notebook runs). It keeps Jupyter kernels in `.jupyter/` (git-ignored) so a global kernel from another environment cannot shadow the shell's Python. macOS and aarch64 are untested.
+
 Toolchain by language (install what the work at hand requires; every project README records exact versions):
 
 | Need | Tools |
 | --- | --- |
 | C++ | GCC or Clang with C++17/20, CMake ≥ 3.20 (OpenMP, MPI and CUDA as required) |
 | Julia | Julia 1.x; use a project environment (`julia --project`) |
-| Python | Python 3 with a virtual environment (`python3 -m venv .venv`) |
+| Python | Python 3.13 and the scientific stack from the Nix flake (`nix develop path:.`) |
 | Visualization | ParaView (`pvbatch` for scripted rendering), or PyVista |
 | CFD software | OpenFOAM, SU2, Gmsh as needed for a given study |
 

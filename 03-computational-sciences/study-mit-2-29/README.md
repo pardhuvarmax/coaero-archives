@@ -8,13 +8,16 @@ My own working notes for the course, one directory per lecture. Each lecture dir
 
 ## Running the notebooks
 
+The environment (Python 3.13, NumPy, SciPy, Matplotlib, JupyterLab) comes from the repository's Nix flake, so there is no Python version or package set to manage by hand.
+
 ```
-python3 -m venv .venv && source .venv/bin/activate
-pip install -r requirements.txt
+cd <repository root>
+nix develop path:.
+cd 03-computational-sciences/study-mit-2-29
 jupyter lab
 ```
 
-The notebooks are committed without outputs. Run them top to bottom. Results quoted in each README were recorded on the date and with the versions stated there.
+Open the notebook in the lecture directory and run it top to bottom. The notebooks are committed without outputs. Results quoted in each README were recorded on the date and with the versions stated there. See the [root README](../../README.md#quick-start) for the Nix setup and why `path:.` is used.
 
 ## How each lecture is organised
 

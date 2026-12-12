@@ -49,6 +49,10 @@ For each method, document the algorithm in pseudocode or equations, its stabilit
 - W. L. Oberkampf and C. J. Roy, *Verification and Validation in Scientific Computing*
 - T. J. R. Hughes, *The Finite Element Method*
 
+## Study logs
+
+- [MIT 2.29 Numerical Fluid Mechanics](study-mit-2-29/README.md): lecture-by-lecture notes and exercises.
+
 ## Policy
 
 - A method write-up states the algorithm, its stability limit, its cost and its order of accuracy, with a source.

@@ -59,6 +59,7 @@ Recorded on 2026-12-12 by executing the notebook inside the repository's Nix she
 | 256 | 1.54e-04 | 2.00 |
 
 - Taylor-Green divergence at N = 64: 4.7e-15 (round-off). A field that is not divergence-free (u = sin x, v = 0) gives max |div| ≈ 1.
+- Energy decay (notebook section 5b, N = 64, ν = 0.5, 0.2, 0.05, 0.01, t from 0 to 10): the grid values of E(t)/E(0) match exp(−4νt) to round-off (max difference 2e-16). The exact fields are only sampled in time, so this checks the formula, not a solver. It becomes the baseline for judging numerical dissipation once time stepping is introduced.
 - Superposition test at N = 64: max |C(a+b) − C(a) − C(b)| = 1.99 for the convective term, 1.9e-13 for the Laplacian.
 
 ## Self-check
@@ -70,7 +71,7 @@ Recorded on 2026-12-12 by executing the notebook inside the repository's Nix she
 
 ## Exercises (in the notebook, section 7)
 
-1. Change ν and re-run the order study.
+1. Change ν and re-run from the cell that defines it (`Run All`). The residual order stays 2 and its size barely changes (ν only enters through the viscous term). The effect of ν is visible in section 5b.
 2. Replace central differences by forward differences and explain the observed order.
 3. Plot the vorticity of the Taylor-Green field.
 4. Check that the kinetic energy decays like e^(−4νt).

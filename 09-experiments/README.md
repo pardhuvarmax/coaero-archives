@@ -8,7 +8,9 @@ Example question: *How does grid refinement affect the numerical accuracy of a l
 
 ## Status
 
-No experiments yet. Directories are created when an experiment is actually run.
+One experiment so far:
+
+- [hypersonic-shock-geometry](hypersonic-shock-geometry/README.md): Mach-6 cylinder bow-shock stand-off and curvature against Billig's correlation, with an OpenFOAM cross-check. Code and report live in the [separate repository](https://github.com/pardhuvarmax/hypersonic-shock-geometry).
 
 ## Candidate topics
 

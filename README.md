@@ -46,7 +46,7 @@ Cross-language implementations of the *same* problem are a deliberate goal. They
 | [06-high-performance-computing](06-high-performance-computing/README.md) | Architecture, SIMD, OpenMP, MPI, GPU, domain decomposition, scaling, profiling | README |
 | [07-programming-and-computational-tools](07-programming-and-computational-tools/README.md) | Julia, C++, Python, Fortran; libraries; OpenFOAM, SU2, Gmsh, ParaView; infrastructure | README |
 | [08-projects](08-projects/README.md) | Substantial solvers and engineering software | README, no projects yet |
-| [09-experiments](09-experiments/README.md) | One question per experiment, with reproducibility details | README, no experiments yet |
+| [09-experiments](09-experiments/README.md) | One question per experiment, with reproducibility details | README, 1 experiment ([hypersonic-shock-geometry](09-experiments/hypersonic-shock-geometry/README.md)) |
 | [10-benchmarks-and-performance](10-benchmarks-and-performance/README.md) | Measured performance, with full environment documentation | README, no benchmarks yet |
 | [11-research-and-literature](11-research-and-literature/README.md) | Literature, research questions, hypotheses, reproduction studies | README |
 | [12-courses-and-learning-resources](12-courses-and-learning-resources/README.md) | Eight learning paths and trusted resources | README, six stored MIT OCW courses |

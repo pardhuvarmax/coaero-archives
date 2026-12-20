@@ -6,6 +6,22 @@ Type: **verification and exploration** against Billig's correlation and exact re
 
 The full 20-page report (colour and black-and-white versions, `paper/report_color.pdf` and `paper/report_bw.pdf`), all source code, the run scripts and the complete run log are in the repository above; this file is the summary in this archive's template.
 
+## Videos
+
+Two time-accurate simulations were rendered to 1080p video (the solver runs with one global time step instead of marching to steady state). Click a preview for the full mp4; the previews are GIFs hosted in the repository above.
+
+**Flow, shock and live measurements.** Density, Mach number, numerical schlieren, a nose zoom and the stagnation-line profile, with live histories of the shock stand-off, wall pressure and stagnation curvature against Billig and the exact pitot value. HLLE + van Albada, 192x480 cells, t = 0 to 5.
+
+[![Mach 6 cylinder simulation](https://raw.githubusercontent.com/pardhuvarmax/hypersonic-shock-geometry/main/videos/video_192_preview.gif)](https://github.com/pardhuvarmax/hypersonic-shock-geometry/blob/main/videos/video_192.mp4)
+
+Over the last 20% of the run: wall pressure 46.84 (exact 46.815), stand-off 0.4447 by a simple midpoint crossing (still creeping towards the steady value 0.4468), curvature at l = 0.4 R of 0.442 +- 0.003 (Billig 0.421). A 96x240 version is in the repository.
+
+**Wake damage from shear-wave diffusion.** HLLC with characteristic reconstruction at 96x240, plain against shear diffusion everywhere and sensor-gated (thresholds 2 and 20), compared at equal physical time, with a control curve (HLLC against itself 0.1 time units earlier) to separate damage from the unsteady wake merely moving.
+
+[![Wake damage](https://raw.githubusercontent.com/pardhuvarmax/hypersonic-shock-geometry/main/videos/wake_damage_preview.gif)](https://github.com/pardhuvarmax/hypersonic-shock-geometry/blob/main/videos/wake_damage.mp4)
+
+Mean wake rms density difference to HLLC over t = 4 to 5: 24.3% (diffusion everywhere), 22.2% (sensor t = 2), 1.5% (sensor t = 20), control 0.43%. In front of the body all three differ by 2.1-2.3% (control 0.39%). One resolution and one start-up only; an iteration-count start-up of 600 blew up, so these runs stay first order until t = 1.5.
+
 ## 1. Research question
 
 For inviscid Mach-6 flow over a circular cylinder, (a) does a locally written second-order finite-volume solver reproduce the shock stand-off and stagnation state, and (b) can the stagnation curvature of the captured shock be measured accurately enough to compare with Billig's value, and at what smoothing length does the measurement become noise?

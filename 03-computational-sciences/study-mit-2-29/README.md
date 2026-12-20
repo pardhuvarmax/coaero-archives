@@ -5,6 +5,7 @@ My own working notes for the course, one directory per lecture. Each lecture dir
 | Lecture | Topic | Notes and notebook | Status |
 | --- | --- | --- | --- |
 | 1 | Course introduction, equations to be solved | [lecture-01](lecture-01/README.md) | Notes and notebook done; self-check open |
+| 2 | Round-off, truncation, Taylor series, finite differences, error propagation | [lecture-02](lecture-02/README.md) | Notes and notebook done; self-check open |
 
 ## Running the notebooks
 

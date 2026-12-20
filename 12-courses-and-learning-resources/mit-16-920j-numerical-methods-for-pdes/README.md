@@ -21,6 +21,14 @@ Suggested credit: *Prof. Boo Cheong Khoo, Prof. Jacob White, Prof. Jaime Peraire
 
 Reuse requires attribution, non-commercial use and share-alike terms for adaptations. See the [root README](../../README.md#third-party-material-and-licences).
 
+## Parts not covered by the Creative Commons licence
+
+Some figures, images and text inside these PDFs belong to third parties or students and are marked "All rights reserved. This content is excluded from our Creative Commons license" (see [MIT OCW fair-use notice](https://ocw.mit.edu/help/faq-fair-use/)). The CC BY-NC-SA 4.0 licence above does **not** apply to those parts. A text scan of the stored PDFs found such notices in:
+
+- `other-materials/ps4sol.pdf`
+
+The scan reads only the text layer of the PDFs, so notices that exist only inside images are not detected and other files may also contain excluded material. Remove these files if you need a clean CC BY-NC-SA set.
+
 ## About the course
 
 A presentation of the fundamentals of modern numerical techniques for a wide range of linear and nonlinear elliptic, parabolic and hyperbolic partial differential equations and integral equations central to a wide variety of applications in science, engineering, and other fields. Topics include: Mathematical Formulations; Finite Difference and Finite Volume Discretizations; Finite Element Discretizations; Boundary Element Discretizations; Direct and Iterative Solution Methods. This course was also taught as part of the {{% resource_link "12050191-e337-4a9b-8677-07f4dd259054" "Singapore-MIT Alliance" %}} (SMA) programme as course number SMA 5212 (Numerical Methods for Partial Differential Equations).

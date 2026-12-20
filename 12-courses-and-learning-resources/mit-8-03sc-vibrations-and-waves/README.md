@@ -21,6 +21,14 @@ Suggested credit: *Prof. Yen-Jie Lee. 8.03SC Physics III: Vibrations and Waves, 
 
 Reuse requires attribution, non-commercial use and share-alike terms for adaptations. See the [root README](../../README.md#third-party-material-and-licences).
 
+## Parts not covered by the Creative Commons licence
+
+Some figures, images and text inside these PDFs belong to third parties or students and are marked "All rights reserved. This content is excluded from our Creative Commons license" (see [MIT OCW fair-use notice](https://ocw.mit.edu/help/faq-fair-use/)). The CC BY-NC-SA 4.0 licence above does **not** apply to those parts. A text scan of the stored PDFs found such notices in:
+
+- `syllabus/MIT8_03SCF16_Textbook.pdf`
+
+The scan reads only the text layer of the PDFs, so notices that exist only inside images are not detected and other files may also contain excluded material. Remove these files if you need a clean CC BY-NC-SA set.
+
 ## About the course
 
 Vibrations and waves are everywhere. If you take any system and disturb it from a stable equilibrium, the resultant motion will be waves and vibrations. Think of a guitar string—pluck the string, and it vibrates. The sound waves generated make their way to our ears, and we hear the string’s sound. Our eyes see what’s happening because they receive the electromagnetic waves of the light reflected from the guitar string, so that we can recognize the beautiful sinusoidal waves on the string. In fact, without vibrations and waves, we could not recognize the universe around us at all! The amazing thing is that we can describe many fascinating phenomena arising from very different physical systems with mathematics. This course will provide you with the concepts and mathematical tools necessary to understand and explain a broad range of vibrations and waves. You will learn that waves come from many interconnected (coupled) objects when they are vibrating together. We will discuss many of these phenomena, along with related topics, including mechanical vibrations and waves, sound waves, electromagnetic waves, optics, and gravitational waves.

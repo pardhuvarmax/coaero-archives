@@ -21,6 +21,14 @@ Suggested credit: *Prof. Steven G. Johnson. 18.335J Introduction to Numerical Me
 
 Reuse requires attribution, non-commercial use and share-alike terms for adaptations. See the [root README](../../README.md#third-party-material-and-licences).
 
+## Parts not covered by the Creative Commons licence
+
+Some figures, images and text inside these PDFs belong to third parties or students and are marked "All rights reserved. This content is excluded from our Creative Commons license" (see [MIT OCW fair-use notice](https://ocw.mit.edu/help/faq-fair-use/)). The CC BY-NC-SA 4.0 licence above does **not** apply to those parts. A text scan of the stored PDFs found such notices in:
+
+- `resource-index/MIT18_335JS19_lec25.pdf`
+
+The scan reads only the text layer of the PDFs, so notices that exist only inside images are not detected and other files may also contain excluded material. Remove these files if you need a clean CC BY-NC-SA set.
+
 ## About the course
 
 This course offers an advanced introduction to numerical analysis, with a focus on accuracy and efficiency of numerical algorithms. Topics include sparse-matrix/iterative and dense-matrix algorithms in numerical linear algebra (for linear systems and eigenproblems), floating-point arithmetic, backwards error analysis, conditioning, and stability. Other computational topics (e.g., numerical integration or nonlinear optimization) are also surveyed.

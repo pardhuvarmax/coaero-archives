@@ -21,6 +21,14 @@ Suggested credit: *Prof. Manuel Martinez-Sanchez. 16.50 Introduction to Propulsi
 
 Reuse requires attribution, non-commercial use and share-alike terms for adaptations. See the [root README](../../README.md#third-party-material-and-licences).
 
+## Parts not covered by the Creative Commons licence
+
+Some figures, images and text inside these PDFs belong to third parties or students and are marked "All rights reserved. This content is excluded from our Creative Commons license" (see [MIT OCW fair-use notice](https://ocw.mit.edu/help/faq-fair-use/)). The CC BY-NC-SA 4.0 licence above does **not** apply to those parts. A text scan of the stored PDFs found such notices in:
+
+- `lecture-notes/MIT16_50S12_lec14.pdf`
+
+The scan reads only the text layer of the PDFs, so notices that exist only inside images are not detected and other files may also contain excluded material. Remove these files if you need a clean CC BY-NC-SA set.
+
 ## About the course
 
 This course presents aerospace propulsive devices as systems, with functional requirements and engineering and environmental limitations along with requirements and limitations that constrain design choices. Both air-breathing and rocket engines are covered, at a level which enables rational integration of the propulsive system into an overall vehicle design. Mission analysis, fundamental performance relations, and exemplary design solutions are presented.

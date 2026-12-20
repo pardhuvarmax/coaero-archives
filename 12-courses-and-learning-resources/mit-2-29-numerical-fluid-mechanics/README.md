@@ -71,3 +71,22 @@ Obtained as the OCW offline course download (`2.29-spring-2015.zip`, retrieved 2
 ## Using it
 
 Work through the lectures in order alongside the readings. For each numerical method, reproduce the MATLAB result, then re-implement it in Julia, C++ or Python and compare. Record order-of-accuracy and convergence checks as described in [03](../../03-computational-sciences/README.md). Your own solutions and results belong in [09-experiments](../../09-experiments/README.md), not in this directory.
+
+## Parts not covered by the Creative Commons licence
+
+Some figures, images and text inside these PDFs belong to third parties or students and are marked "All rights reserved. This content is excluded from our Creative Commons license" (see [MIT OCW fair-use notice](https://ocw.mit.edu/help/faq-fair-use/)). The CC BY-NC-SA 4.0 licence above does **not** apply to those parts. A text scan of the stored PDFs found such notices in:
+
+- `lecture-notes/lecture-01.pdf`
+- `lecture-notes/lecture-12.pdf`
+- `lecture-notes/lecture-13.pdf`
+- `lecture-notes/lecture-14.pdf`
+- `lecture-notes/lecture-15.pdf`
+- `lecture-notes/lecture-18.pdf`
+- `lecture-notes/lecture-21.pdf`
+- `lecture-notes/lecture-22.pdf`
+- `lecture-notes/lecture-23.pdf`
+- `lecture-notes/lecture-24.pdf`
+- `lecture-notes/lecture-25.pdf`
+- `problem-sets/problem-set-5.pdf`
+
+The scan reads only the text layer of the PDFs, so notices that exist only inside images are not detected and other files may also contain excluded material. Remove these files if you need a clean CC BY-NC-SA set.

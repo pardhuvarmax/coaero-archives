@@ -4,7 +4,7 @@
 
 Type: **verification and exploration** against Billig's correlation and exact relations, with an independent-code cross-check. Not a paper reproduction. It is the first, deliberately minimal pass of test case T6 of the proposal in [11-research-and-literature/differential-geometric-shock-analysis](../../11-research-and-literature/differential-geometric-shock-analysis/).
 
-The full 20-page report (colour and black-and-white versions, `report_color.pdf` and `report_bw.pdf`), all source code, the run scripts and the complete run log are in the repository above; this file is the summary in this archive's template.
+The full 20-page report (colour and black-and-white versions, `paper/report_color.pdf` and `paper/report_bw.pdf`), all source code, the run scripts and the complete run log are in the repository above; this file is the summary in this archive's template.
 
 ## 1. Research question
 
@@ -28,7 +28,7 @@ Cell-centred FV on a polar O-grid with radial stretching; MUSCL on primitive or 
 
 ## 6. Experimental configuration
 
-Grids $48\times120$, $96\times240$, $192\times480$ ($N_\theta \times N_r$). 80 catalogued runs (limiter, flux, reconstruction, CFL, start-up, grid offset, symmetry, full plane, shear-wave diffusion and shock-sensor variants); no random seeds except a fixed seed (7) in the Monte Carlo noise study. Full list: `analysis_table.txt` in the repository. OpenFOAM: minmod only (van Leer and van Albada crash), $96\times240$ and $192\times480$ initialised by `mapFields` from OpenFOAM's own coarser solution, run to $t = 20$.
+Grids $48\times120$, $96\times240$, $192\times480$ ($N_\theta \times N_r$). 80 catalogued runs (limiter, flux, reconstruction, CFL, start-up, grid offset, symmetry, full plane, shear-wave diffusion and shock-sensor variants); no random seeds except a fixed seed (7) in the Monte Carlo noise study. Full list: `results/analysis_table.txt` in the repository. OpenFOAM: minmod only (van Leer and van Albada crash), $96\times240$ and $192\times480$ initialised by `mapFields` from OpenFOAM's own coarser solution, run to $t = 20$.
 
 ## 7. Environment
 
@@ -62,4 +62,4 @@ GCC 16.2.1 (`-O3 -fopenmp`), Python 3.15.0 with NumPy 2.5.5, SciPy 1.18.1, Matpl
 
 ## Reproduce
 
-In the repository: `gcc -O3 -fopenmp euler2d.c -lm -o euler2d`, the `run_*.sh` scripts, `python analyze_all.py > analysis_table.txt`, `julia --project=julia julia/figures.jl`, `make -C paper`. Solution fields and OpenFOAM cases are not committed; the scripts regenerate them.
+In the repository: `gcc -O3 -fopenmp c-src/euler2d.c -lm -o bin/euler2d`, the `scripts/run_*.sh` launchers, `python python-src/analyze_all.py > results/analysis_table.txt`, `julia --project=julia-src julia-src/figures.jl`, `make -C paper`. Solution fields and OpenFOAM cases are not committed; the scripts regenerate them.

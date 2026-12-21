@@ -22,6 +22,28 @@ Over the last 20% of the run: wall pressure 46.84 (exact 46.815), stand-off 0.44
 
 Mean wake rms density difference to HLLC over t = 4 to 5: 24.3% (diffusion everywhere), 22.2% (sensor t = 2), 1.5% (sensor t = 20), control 0.43%. In front of the body all three differ by 2.1-2.3% (control 0.39%). One resolution and one start-up only; an iteration-count start-up of 600 blew up, so these runs stay first order until t = 1.5.
 
+Five further videos:
+
+**Mach sweep, 4 to 20.** Eleven steady 96x240 runs against Billig. Stand-off is within 2% for M >= 6 and wall pressure matches the pitot value (except unconverged M = 14). Stagnation curvature is 8-25% below Billig for M >= 7; the same estimator on Billig's exact curve returns Billig's value, so the cause is unresolved. Runs at M = 5, 8, 14, 16, 18 did not converge and are marked.
+
+[![Mach sweep](https://raw.githubusercontent.com/pardhuvarmax/hypersonic-shock-geometry/main/videos/mach_sweep_preview.gif)](https://github.com/pardhuvarmax/hypersonic-shock-geometry/blob/main/videos/mach_sweep.mp4)
+
+**Measurement pipeline.** Step-by-step view of how the shock is localised and its curvature estimated from the flow field.
+
+[![Measurement pipeline](https://raw.githubusercontent.com/pardhuvarmax/hypersonic-shock-geometry/main/videos/pipeline_long_hlle_va_preview.gif)](https://github.com/pardhuvarmax/hypersonic-shock-geometry/blob/main/videos/pipeline_long_hlle_va.mp4)
+
+**Noise floor.** Monte Carlo of the curvature estimate under shock-position noise: the noise grows steeply as the smoothing length shrinks (roughly l^(-5/2)).
+
+[![Noise floor](https://raw.githubusercontent.com/pardhuvarmax/hypersonic-shock-geometry/main/videos/noise_floor_preview.gif)](https://github.com/pardhuvarmax/hypersonic-shock-geometry/blob/main/videos/noise_floor.mp4)
+
+**Start-up transient.** Slow-motion impulsive start: stand-off 0.22, 0.30, 0.38, 0.43 at t = 0.25, 0.5, 1, 2; wall pressure falls from about 50 to 46.3.
+
+[![Start-up transient](https://raw.githubusercontent.com/pardhuvarmax/hypersonic-shock-geometry/main/videos/startup_192_preview.gif)](https://github.com/pardhuvarmax/hypersonic-shock-geometry/blob/main/videos/startup_192.mp4)
+
+**Full-plane wake.** Does the inviscid wake go asymmetric? Not through t = 12: rms asymmetry below 0.12%, transverse force at most 2e-7 of the drag, one short burst near t = 9-11. A longer run might differ.
+
+[![Full-plane wake](https://raw.githubusercontent.com/pardhuvarmax/hypersonic-shock-geometry/main/videos/full_wake_preview.gif)](https://github.com/pardhuvarmax/hypersonic-shock-geometry/blob/main/videos/full_wake.mp4)
+
 ## 1. Research question
 
 For inviscid Mach-6 flow over a circular cylinder, (a) does a locally written second-order finite-volume solver reproduce the shock stand-off and stagnation state, and (b) can the stagnation curvature of the captured shock be measured accurately enough to compare with Billig's value, and at what smoothing length does the measurement become noise?

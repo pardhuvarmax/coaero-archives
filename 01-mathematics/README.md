@@ -20,6 +20,12 @@ Build the mathematical foundation needed for physical modelling and numerical si
 | Dimensional analysis | Buckingham Pi, similarity, non-dimensionalization | Reynolds, Mach, Prandtl numbers; scaling |
 | Mathematical modelling | Governing equations, assumptions, closure, scale separation | All simulation work |
 
+## Subdirectories
+
+| Directory | Content |
+| --- | --- |
+| [calculus](calculus/README.md) | Precalculus reference and Calculus I notebooks (SageMath) |
+
 ## Key concepts to master
 
 - Classification of PDEs and its link to numerical method choice (elliptic → iterative solvers; hyperbolic → upwinding, characteristics).

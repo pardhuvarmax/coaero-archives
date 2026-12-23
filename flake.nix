@@ -1,5 +1,5 @@
 {
-  description = "CoAero Archives: computational aerospace development environment (Python, Julia, C++/Fortran, MPI, Gmsh)";
+  description = "CoAero Archives: computational aerospace development environment (Python, SageMath, Julia, C++/Fortran, MPI, Gmsh)";
 
   inputs = {
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
@@ -39,6 +39,9 @@
               # Python 3.13 scientific stack and Jupyter
               python
 
+              # SageMath (its Jupyter kernel is registered in shellHook)
+              sage
+
               # Julia
               julia-bin
 
@@ -69,6 +72,16 @@
               export JUPYTER_DATA_DIR="$(git rev-parse --show-toplevel 2>/dev/null || pwd)/.jupyter"
               python -m ipykernel install --user --name python3 \
                 --display-name "Python 3 (CoAero Nix)" >/dev/null 2>&1
+
+              # SageMath kernel (runs in Sage's own Python environment)
+              mkdir -p "$JUPYTER_DATA_DIR/kernels/sagemath"
+              cat > "$JUPYTER_DATA_DIR/kernels/sagemath/kernel.json" <<EOF
+              {
+                "argv": ["${pkgs.sage}/bin/sage", "--python", "-m", "sage.repl.ipython_kernel", "-f", "{connection_file}"],
+                "display_name": "SageMath ${pkgs.sage.version}",
+                "language": "sage"
+              }
+              EOF
 
               echo "CoAero Archives environment ready ($(python --version), system ${system})"
               echo "Python: jupyter lab | Julia: julia | C++: g++, cmake | MPI: mpirun | Mesh: gmsh"

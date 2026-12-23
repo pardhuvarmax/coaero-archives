@@ -108,7 +108,7 @@ git clone git@github.com:pardhuvarmax/coaero-archives.git
 cd coaero-archives
 ```
 
-**Reproducible environment with Nix (recommended).** The root [`flake.nix`](flake.nix) provides Python 3.13 (NumPy, SciPy, SymPy, pandas, Matplotlib, h5py, JupyterLab), Julia, GCC/gfortran, CMake, Ninja, GDB, Open MPI, HDF5 and Gmsh, with the exact versions pinned in `flake.lock`:
+**Reproducible environment with Nix (recommended).** The root [`flake.nix`](flake.nix) provides Python 3.13 (NumPy, SciPy, SymPy, pandas, Matplotlib, h5py, JupyterLab), SageMath (with a Jupyter kernel), Julia, GCC/gfortran, CMake, Ninja, GDB, Open MPI, HDF5 and Gmsh, with the exact versions pinned in `flake.lock`:
 
 ```
 nix develop path:.        # enter the shell (flakes enabled)

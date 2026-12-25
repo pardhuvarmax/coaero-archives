@@ -9,7 +9,7 @@ Build the single- and multivariable calculus needed for physical modelling, trun
 | Notebook | Content | Status |
 | --- | --- | --- |
 | [PreCalculus.ipynb](PreCalculus.ipynb) | Compact reference: number systems, algebra, exponents and logarithms, functions, trigonometry, coordinate geometry, sequences and series, matrices and vectors, 3D geometry, multivariable functions, calculus preview | Complete |
-| [01_Calculus_I.ipynb](01_Calculus_I.ipynb) | Part 1 (Sections 1–4): functions, domain and range, families of functions and their properties, piecewise functions, functions of several variables, transformations, composition, inverse functions | Sections 1–4 complete |
+| [01_Calculus_I.ipynb](01_Calculus_I.ipynb) | Sections 1–5: functions, domain and range, families of functions and their properties, piecewise functions, functions of several variables, transformations, composition, inverse functions; limits (tangent problem, one-sided and infinite limits, limit laws, squeeze theorem, ε–δ definition, limits at infinity) | Sections 1–5 complete |
 
 `PreCalculus.ipynb` is deliberately compact (a reference to look things up in). The Calculus notebooks are full study notebooks.
 
@@ -21,8 +21,8 @@ Build the single- and multivariable calculus needed for physical modelling, trun
 | 2 | Function transformations | Done |
 | 3 | Composite functions | Done |
 | 4 | Inverse functions | Done |
-| 5 | Limits | Next |
-| 6 | Continuity | Planned |
+| 5 | Limits | Done |
+| 6 | Continuity | Next |
 | 7 | Derivatives: definition and rules | Planned |
 | 8 | Applications of derivatives | Planned |
 | 9 | Integrals and the Fundamental Theorem of Calculus | Planned |
@@ -49,6 +49,10 @@ Every topic follows the same pattern:
 - Composition and decomposition of functions: the foundation of the chain rule.
 - Inverse functions and restricted domains: the foundation of inverse trigonometric functions, logarithms and solving equations.
 - Fields $f(x,y,z,t)$: the objects a CFD simulation approximates.
+- A limit describes behaviour *near* a point and ignores the value *at* it; both one-sided limits must agree.
+- A cancelled factor leaves a **hole** only if it disappears from the denominator completely; otherwise a vertical asymptote remains.
+- Squeeze theorem and $\sin x/x\to1$ for oscillating or trigonometric limits; $\varepsilon$–$\delta$ as the rigorous definition.
+- Numerical evidence is not proof: slow convergence and round-off (cancellation) both mislead.
 
 ## Computational approach
 

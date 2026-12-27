@@ -10,9 +10,9 @@ Build the single- and multivariable calculus needed for physical modelling, trun
 | --- | --- | --- |
 | [PreCalculus.ipynb](PreCalculus.ipynb) | Compact reference: number systems, algebra, exponents and logarithms, functions, trigonometry, coordinate geometry, sequences and series, matrices and vectors, 3D geometry, multivariable functions, calculus preview | Complete |
 | [01_Calculus_I.ipynb](01_Calculus_I.ipynb) | Sections 1–5: functions, domain and range, families of functions and their properties, piecewise functions, functions of several variables, transformations, composition, inverse functions; limits (tangent problem, one-sided and infinite limits, limit laws, squeeze theorem, ε–δ definition, limits at infinity) | Sections 1–5 complete |
-| [Calculus_Worked_Problems.ipynb](Calculus_Worked_Problems.ipynb) | Practice companion: 17 solved problems and a mixed test with handwritten solutions transcribed and checked in Sage, from domains and limits through substitution to double integrals (both orders, regions between curves), plus the theory of polar double integrals | Ongoing; 2 open problems |
+| [03_Calculus_III.ipynb](03_Calculus_III.ipynb) | Practice companion: 17 solved problems and a mixed test with handwritten solutions transcribed and checked in Sage, from domains and limits through substitution to double integrals (both orders, regions between curves), plus the theory of polar double integrals | Ongoing; 2 open problems |
 
-`PreCalculus.ipynb` is deliberately compact (a reference to look things up in). The numbered Calculus notebooks are full study notebooks. `Calculus_Worked_Problems.ipynb` follows the practice as it happens, so it runs ahead of them into Calculus III.
+`PreCalculus.ipynb` is deliberately compact (a reference to look things up in). `01_Calculus_I.ipynb` is a full study notebook. `03_Calculus_III.ipynb` is a worked-problems notebook that starts with a recap of Calculus I and will grow with the Calculus III topics.
 
 ## Planned structure of Calculus I
 
@@ -28,7 +28,7 @@ Build the single- and multivariable calculus needed for physical modelling, trun
 | 8 | Applications of derivatives | Planned |
 | 9 | Integrals and the Fundamental Theorem of Calculus | Planned |
 
-Later parts (Calculus II: techniques of integration, sequences and series; Calculus III: partial derivatives, multiple integrals, vector calculus) will be added here as separate notebooks.
+Calculus II (techniques of integration, sequences and series) will be added here as `02_Calculus_II.ipynb`. Calculus III has started in `03_Calculus_III.ipynb` with double integrals; triple integrals and vector calculus come next.
 
 ## Notebook structure
 

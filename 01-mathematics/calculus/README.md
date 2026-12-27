@@ -9,10 +9,10 @@ Build the single- and multivariable calculus needed for physical modelling, trun
 | Notebook | Content | Status |
 | --- | --- | --- |
 | [PreCalculus.ipynb](PreCalculus.ipynb) | Compact reference: number systems, algebra, exponents and logarithms, functions, trigonometry, coordinate geometry, sequences and series, matrices and vectors, 3D geometry, multivariable functions, calculus preview | Complete |
-| [01_Calculus_I.ipynb](01_Calculus_I.ipynb) | Sections 1–5: functions, domain and range, families of functions and their properties, piecewise functions, functions of several variables, transformations, composition, inverse functions; limits (tangent problem, one-sided and infinite limits, limit laws, squeeze theorem, ε–δ definition, limits at infinity) | Sections 1–5 complete |
-| [03_Calculus_III.ipynb](03_Calculus_III.ipynb) | Practice companion: 17 solved problems and a mixed test with handwritten solutions transcribed and checked in Sage, from domains and limits through substitution to double integrals (both orders, regions between curves), plus the theory of polar double integrals | Ongoing; 2 open problems |
+| [01_Calculus_I.ipynb](01_Calculus_I.ipynb) | Sections 1–5: functions, domain and range, families of functions and their properties, piecewise functions, functions of several variables, transformations, composition, inverse functions; limits (tangent problem, one-sided and infinite limits, limit laws, squeeze theorem, ε–δ definition, limits at infinity); **worked problems** for Sections 1–5: 12 solved problems, a mixed test and 1 open problem | Sections 1–5 complete |
+| [03_Calculus_III.ipynb](03_Calculus_III.ipynb) | Bridge (derivative, integral, Fundamental Theorem, substitution); double integrals over regions, changing the order, regions between curves; polar coordinates with pipe flow; 5 solved problems and 1 open problem, all checked in Sage | Double integrals done; open problem in polar |
 
-`PreCalculus.ipynb` is deliberately compact (a reference to look things up in). `01_Calculus_I.ipynb` is a full study notebook. `03_Calculus_III.ipynb` is a worked-problems notebook that starts with a recap of Calculus I and will grow with the Calculus III topics.
+`PreCalculus.ipynb` is deliberately compact (a reference to look things up in). `01_Calculus_I.ipynb` is a full study notebook. `03_Calculus_III.ipynb` opens with a short bridge on derivatives and integrals, because there is no Calculus II notebook yet, and will grow with the Calculus III topics.
 
 ## Planned structure of Calculus I
 

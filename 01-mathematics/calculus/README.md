@@ -10,8 +10,9 @@ Build the single- and multivariable calculus needed for physical modelling, trun
 | --- | --- | --- |
 | [PreCalculus.ipynb](PreCalculus.ipynb) | Compact reference: number systems, algebra, exponents and logarithms, functions, trigonometry, coordinate geometry, sequences and series, matrices and vectors, 3D geometry, multivariable functions, calculus preview | Complete |
 | [01_Calculus_I.ipynb](01_Calculus_I.ipynb) | Sections 1–5: functions, domain and range, families of functions and their properties, piecewise functions, functions of several variables, transformations, composition, inverse functions; limits (tangent problem, one-sided and infinite limits, limit laws, squeeze theorem, ε–δ definition, limits at infinity) | Sections 1–5 complete |
+| [Calculus_Worked_Problems.ipynb](Calculus_Worked_Problems.ipynb) | Practice companion: 17 solved problems and a mixed test with handwritten solutions transcribed and checked in Sage, from domains and limits through substitution to double integrals (both orders, regions between curves), plus the theory of polar double integrals | Ongoing; 2 open problems |
 
-`PreCalculus.ipynb` is deliberately compact (a reference to look things up in). The Calculus notebooks are full study notebooks.
+`PreCalculus.ipynb` is deliberately compact (a reference to look things up in). The numbered Calculus notebooks are full study notebooks. `Calculus_Worked_Problems.ipynb` follows the practice as it happens, so it runs ahead of them into Calculus III.
 
 ## Planned structure of Calculus I
 
